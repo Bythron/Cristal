@@ -52,7 +52,6 @@ html body .TeJUR2Ktcfk->div{box-sizing:border-box;height:52px!important;margin-b
 html:root:has(.d6lC1DgobB8-:not(._8rokD7RzR4Q-)){--cr-barra:92px;--cr-flechas:13px}
 html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .oLRWSnXHl10-{height:36px}
 html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .AvYYV-KXj-0-{height:60px;min-height:60px;margin-top:32px}
-html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .lTKivHuJlDM-{height:32px}
 html body:has(.d6lC1DgobB8-:not(._8rokD7RzR4Q-)) .jsz9DAW75D8-{margin-top:var(--cr-barra);height:calc(100% - var(--cr-barra) - 10px);padding-top:14px}
 
 /* Windows: la sección es hija directa y mide 52px (así su menú abre en su sitio); el azul se pinta solo en los 32px del centro */
@@ -76,6 +75,10 @@ html body:has(.XE0-5ReyAJc->.Bxv-rzq11qA-:not([style*="none"])):not(:has(.Window
 html body .lTKivHuJlDM-{position:relative;z-index:2;height:40px;margin:0 16px 0 0!important;padding:0 5px;gap:2px;border-radius:20px;background:var(--cr-vidrio);-webkit-backdrop-filter:var(--cr-lente);backdrop-filter:var(--cr-lente);box-shadow:var(--cr-filo)}
 html body .VqBHOVNze5M-{max-height:30px;height:30px;padding:0 12px 0 3px;border-radius:15px;gap:7px;background:transparent!important;font-size:13px}
 html body .VqBHOVNze5M-:hover{background:var(--cr-relleno-2)!important}
+
+/* Windows: la cuenta baja a la línea de las secciones, debajo de los botones de la ventana */
+html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .vhl-71y9Fbg-{position:static}
+html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .lTKivHuJlDM-{position:absolute;top:42px;right:16px;margin:0!important;-webkit-app-region:no-drag}
 
 /* Iconos de la cápsula: redondos, iguales y sin burbuja; la cuenta va al final */
 html body .lTKivHuJlDM- .VqBHOVNze5M-{margin:0}

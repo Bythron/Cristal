@@ -91,7 +91,7 @@ function abrir() {
     [...lista.children].forEach((n, k) => n.setAttribute('aria-selected', String(k === i)));
     const n = lista.children[i]; n?.scrollIntoView({ block: 'nearest' }); if (n) caja.setAttribute('aria-activedescendant', n.id);
     const r = res[i];
-    pie.replaceChildren(el('span', '', t('↩ Abrir', '↩ Open')), ...(r?.tipo === 'juego' ? [el('span', '', `⌘↩ ${r.a.installed ? t('Jugar', 'Play') : t('Instalar', 'Install')}`)] : []), el('span', '', t('esc Cerrar', 'esc Close')));
+    pie.replaceChildren(el('span', '', t('↩ Abrir', '↩ Open')), ...(r?.tipo === 'juego' ? [el('span', '', `${/Mac/.test(navigator.userAgent) ? '⌘' : 'Ctrl+'}↩ ${r.a.installed ? t('Jugar', 'Play') : t('Instalar', 'Install')}`)] : []), el('span', '', t('esc Cerrar', 'esc Close')));
   };
   const pintar = () => {
     res = buscar(caja.value); i = 0;
