@@ -1,0 +1,7 @@
+/* Sin cristal: superficies lisas y sin arte de fondo. */
+html:root{--cr-cristal:var(--cr-tarjeta)}
+html body .jsz9DAW75D8-::before,html body ._4jbG0oe2QO4-::before{display:none!important}
+html body .gQL2XzFZqMo-{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html:root{--cr-vidrio:var(--cr-tarjeta);--cr-lente:none}
+html body .q3O-Z2poN58-::before{display:none!important}
+.cr-boton:not(.cr-principal),.cr-sig button{background:#2a2a2d!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}

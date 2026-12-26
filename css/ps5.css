@@ -1,0 +1,58 @@
+/* Inicio de Big Picture al estilo PS5: fila de cuadrados arriba, el elegido grande y su dibujo llenando la pantalla */
+html body .BasicUI .l3JGrIrMK00-{--c:11vh;--g:21vh;--h:1.3vh;--m:4.5vw;box-sizing:border-box;height:calc(100vh - 50px);padding-top:calc(var(--basicui-header-height,40px) + 5vh);display:block;overflow:hidden;position:relative}
+/* dibujo del juego */
+html body .BasicUI .l3JGrIrMK00- :is(.Ii-H-52Dzjw-,.PNqI-7IfIqw-){-webkit-mask-image:none;mask-image:none}
+html body .BasicUI .l3JGrIrMK00- ._--wf8MurgEk-{filter:none;opacity:1;object-position:50% 25%}
+html body .BasicUI .l3JGrIrMK00- .Ii-H-52Dzjw-::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b0b0d 50px,#0b0b0d00 170px),linear-gradient(180deg,#000000b3 0,#00000059 32%,#0000 52%),linear-gradient(0deg,#000000d9 0,#00000080 22%,#0000 50%),linear-gradient(90deg,#00000080 0,#0000 45%)}
+/* fila */
+html body .BasicUI .l3JGrIrMK00- ._4Lb5ZR7PF1g-{width:auto;transform:none;z-index:2}
+html body .BasicUI .l3JGrIrMK00- .ErgydTLYErw-{display:none}
+html body .BasicUI .l3JGrIrMK00- .eOVDqb2TKgI-{margin:0;padding:0 0 0 var(--m);height:var(--g)!important;width:auto!important;overflow:visible!important;box-sizing:border-box}
+html body .BasicUI .l3JGrIrMK00- .eOVDqb2TKgI- .ReactVirtualized__Grid{overflow:visible!important;height:var(--g)!important;width:auto!important}
+html body .BasicUI .l3JGrIrMK00- .ReactVirtualized__Grid__innerScrollContainer{display:flex;align-items:flex-start;gap:var(--h);width:max-content!important;max-width:none!important;height:var(--g)!important;overflow:visible!important;transform:translateX(calc(var(--i,0)*-1*(var(--c) + var(--h))));transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+html body .BasicUI .l3JGrIrMK00- .ReactVirtualized__Grid__innerScrollContainer>*{position:relative!important;inset:auto!important;flex:none;width:var(--c)!important;height:var(--c)!important;transition:width .28s cubic-bezier(.2,.8,.2,1),height .28s cubic-bezier(.2,.8,.2,1),opacity .2s}
+html body .BasicUI .l3JGrIrMK00- .ReactVirtualized__Grid__innerScrollContainer>.cr-pasado{opacity:.8}
+html body .BasicUI .l3JGrIrMK00- .ReactVirtualized__Grid__innerScrollContainer>.cr-elegido{width:var(--g)!important;height:var(--g)!important}
+html body .BasicUI .l3JGrIrMK00- .fM-KufRuWbQ-,html body .BasicUI .l3JGrIrMK00- .UkS643S252c-,html body .BasicUI .l3JGrIrMK00- .UkS643S252c->div:first-child,html body .BasicUI .l3JGrIrMK00- .E6FHi-jyiIw-{width:100%!important;height:100%!important;padding:0!important;margin:0!important}
+html body .BasicUI .l3JGrIrMK00- .bxuznikjijI-,html body .BasicUI .l3JGrIrMK00- .raCwrRi6010-,html body .BasicUI .l3JGrIrMK00- .etfNssUOoWY-,html body .BasicUI .l3JGrIrMK00- .FMp8QXopEyQ-{display:none!important}
+html body .BasicUI .l3JGrIrMK00- ._8yMpZzQWXLQ-{width:100%!important;height:100%!important;border-radius:1.7vh!important;overflow:hidden!important;filter:none!important;transform:none!important;animation:none!important;box-shadow:0 4px 14px #0006;outline:0 solid #fff}
+html body .BasicUI .l3JGrIrMK00- ._8yMpZzQWXLQ-::after{display:none}
+html body .BasicUI .l3JGrIrMK00- ._8yMpZzQWXLQ- :is(.u3hyiCLBqlw-,.dinkfHEjtCU-){position:absolute!important;inset:0!important;width:100%!important;height:100%!important;padding:0!important}
+html body .BasicUI .l3JGrIrMK00- ._8yMpZzQWXLQ- img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 30%;border-radius:0!important}
+html body .BasicUI .l3JGrIrMK00- .cr-elegido :is(._8yMpZzQWXLQ-,.vBiGF8lDUsk-):is(:focus,.gpfocus){outline:3px solid #fff!important;outline-offset:3px!important;box-shadow:0 10px 34px #000a!important}
+html body .BasicUI .l3JGrIrMK00- .vBiGF8lDUsk-{border-radius:1.7vh;padding:1vh!important;background:#ffffff2e!important;font-size:1.7vh;line-height:1.25;color:#fff}
+/* nombre junto al elegido; logo y horas abajo */
+#cr-ps5{position:absolute;inset:0;z-index:3;pointer-events:none;color:#fff;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+#cr-ps5 .n{position:absolute;left:calc(var(--m) + var(--x,0)*(var(--c) + var(--h)) + var(--g) + 2vh);top:calc(var(--basicui-header-height,40px) + 5vh + var(--c) + 1.6vh);font-size:2.9vh;line-height:1.3;font-weight:500;letter-spacing:-.01em;white-space:nowrap;text-shadow:0 1px 8px #000a}
+#cr-ps5 .b{position:absolute;left:var(--m);bottom:calc(45px + 7vh);max-width:44vw;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+#cr-ps5 .b img{display:block;max-width:38vw;max-height:23vh;object-fit:contain;object-position:0 100%;filter:drop-shadow(0 4px 18px #000a)}
+#cr-ps5 .b strong{display:block;font-size:6.4vh;line-height:1.05;font-weight:700;letter-spacing:-.025em;text-shadow:0 2px 18px #000a}
+#cr-ps5 .b span{display:block;margin-top:1.6vh;font-size:2.1vh;color:#ffffffd9;text-shadow:0 1px 6px #000c}
+#cr-ps5 .b.entra{animation:cr-ps5 .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes cr-ps5{from{opacity:0;transform:translateX(2vh)}}
+@media (prefers-reduced-motion:reduce){#cr-ps5 .b.entra{animation:none}html body .BasicUI .l3JGrIrMK00- .ReactVirtualized__Grid__innerScrollContainer,html body .BasicUI .l3JGrIrMK00- .ReactVirtualized__Grid__innerScrollContainer>*{transition:none}}
+/* al bajar: tres tarjetas del juego */
+#cr-ps5 .mas{display:inline-flex;align-items:center;gap:.8vh;margin-top:1.8vh;padding:.9vh 2vh;border:0;border-radius:99px;background:#ffffff2e;color:#fff;font:500 1.8vh/1.3 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;pointer-events:auto;cursor:pointer}
+#cr-ps5 .mas:hover{background:#ffffff4d}
+#cr-ps5 .mas::after{content:"";width:.8vh;height:.8vh;border:solid #fff;border-width:0 .25vh .25vh 0;transform:translateY(-.25vh) rotate(45deg)}
+#cr-ps5 .t{position:absolute;left:var(--m);right:var(--m);bottom:calc(45px + 5vh);display:flex;gap:2vh;height:23vh;opacity:0;visibility:hidden;transform:translateY(6vh);transition:opacity .2s,transform .3s cubic-bezier(.2,.8,.2,1),visibility 0s .3s}
+#cr-ps5 .t>button{flex:0 1 46vh;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:.7vh;box-sizing:border-box;margin:0;padding:2.2vh 2.4vh;border:0;border-radius:2vh;background:#1c1c20d9;color:#fff;font:400 1.8vh/1.35 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;text-align:left;cursor:pointer;overflow:hidden;transition:transform .2s cubic-bezier(.2,.8,.2,1),background .2s}
+#cr-ps5 .t>button>*{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0;animation:none}
+#cr-ps5 .t small{font-size:1.8vh;color:#ffffffc4}
+#cr-ps5 .t b{font-size:3vh;line-height:1.2;font-weight:650;letter-spacing:-.015em}
+#cr-ps5 .t .pie{margin-top:auto;display:flex;align-items:center;width:100%;min-height:4.6vh}
+#cr-ps5 .t .pie img{flex:none;width:4.6vh;height:4.6vh;margin-right:.9vh;border-radius:1vh;object-fit:cover;background:#ffffff1f}
+#cr-ps5 .t .gente img{border-radius:50%}
+#cr-ps5 .t .barra{display:block;flex:none;width:100%;height:.8vh;margin-top:.4vh;border-radius:9px;background:linear-gradient(90deg,#fff var(--p,0%),#ffffff33 0)}
+#cr-ps5 .t .play{width:0;height:0;border:solid transparent;border-width:1.5vh 0 1.5vh 2.5vh;border-left-color:#fff;overflow:visible}
+#cr-ps5 .t .baja{width:.5vh;height:2.6vh;margin-left:1vh;background:#fff;overflow:visible;position:relative}
+#cr-ps5 .t .baja::after{content:"";position:absolute;left:-.75vh;bottom:0;width:1.6vh;height:1.6vh;border:solid #fff;border-width:0 .5vh .5vh 0;transform:rotate(45deg);box-sizing:content-box;width:1.1vh;height:1.1vh}
+html body .BasicUI .cr-abajo #cr-ps5 .t{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+html body .BasicUI .cr-abajo #cr-ps5 .t>button{pointer-events:auto}
+html body .BasicUI .cr-abajo #cr-ps5 .b{transform:translateY(-24.5vh)}
+html body .BasicUI .cr-abajo #cr-ps5 .b img{max-height:17vh}
+html body .BasicUI .cr-abajo #cr-ps5 .mas{display:none}
+#cr-ps5 .t>button:hover{background:#2c2c32eb}
+#cr-ps5 .t>button.aqui{background:#36363eeb;transform:scale(1.03);outline:3px solid #fff;outline-offset:3px}
+html body .BasicUI .cr-abajo .cr-elegido :is(._8yMpZzQWXLQ-,.vBiGF8lDUsk-):is(:focus,.gpfocus){outline-color:#ffffff4d!important}
+@media (prefers-reduced-motion:reduce){#cr-ps5 .b,#cr-ps5 .t,#cr-ps5 .t>button{transition:none}}

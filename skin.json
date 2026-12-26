@@ -1,0 +1,195 @@
+{
+  "name": "Cristal",
+  "author": "Bythron",
+  "description": "A calm, glassy look for Steam inspired by macOS, with light and dark modes, a new home page, a console-style Big Picture and handy tools.",
+  "version": "0.19.1",
+  "github": {
+    "owner": "Bythron",
+    "repo_name": "Cristal"
+  },
+  "header_image": "https://raw.githubusercontent.com/Bythron/Cristal/main/images/header.png",
+  "splash_image": "https://raw.githubusercontent.com/Bythron/Cristal/main/images/home-dark.png",
+  "tags": [
+    "macOS",
+    "Light",
+    "Dark",
+    "Glass"
+  ],
+  "Conditions": {
+    "Appearance": {
+      "description": "Automatic follows your system. The Store and Community are always dark.",
+      "default": "Automatic",
+      "values": {
+        "Automatic": {},
+        "Light": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$",
+              "^Steam Games List$",
+              "Menu$",
+              "Supernav$",
+              "^notificationtoasts_",
+              ".friendsui-container",
+              ".ModalDialogPopup",
+              ".FullModalOverlay"
+            ],
+            "src": "opciones/claro.css"
+          }
+        },
+        "Dark": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$",
+              "^Steam Games List$",
+              "Menu$",
+              "Supernav$",
+              "^notificationtoasts_",
+              ".friendsui-container",
+              ".ModalDialogPopup",
+              ".FullModalOverlay"
+            ],
+            "src": "opciones/oscuro.css"
+          }
+        }
+      }
+    },
+    "Transparency": {
+      "description": "Turn off to remove glass and game art backgrounds. Useful if Steam feels slow.",
+      "default": "Yes",
+      "values": {
+        "Yes": {},
+        "No": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$",
+              "^Steam Games List$"
+            ],
+            "src": "opciones/sin-transparencia.css"
+          }
+        }
+      }
+    }
+  },
+  "Patches": [
+    {
+      "MatchRegexString": "^Steam$",
+      "TargetCss": [
+        "css/colores-steam.css",
+        "css/base.css",
+        "css/biblioteca.css",
+        "css/ficha.css",
+        "css/menus.css",
+        "css/vidrio.css",
+        "css/descargas.css",
+        "css/anadir.css"
+      ],
+      "TargetJs": [
+        "js/ajustes.js",
+        "js/arte.js",
+        "js/atras.js",
+        "js/buscador.js",
+        "js/ventana.js"
+      ]
+    },
+    {
+      "MatchRegexString": "Menu$",
+      "TargetCss": [
+        "css/colores-steam.css",
+        "css/base.css",
+        "css/menus.css"
+      ],
+      "TargetJs": "js/ajustes.js"
+    },
+    {
+      "MatchRegexString": "Supernav$",
+      "TargetCss": [
+        "css/colores-steam.css",
+        "css/base.css",
+        "css/menus.css"
+      ],
+      "TargetJs": "js/ajustes.js"
+    },
+    {
+      "MatchRegexString": "^notificationtoasts_",
+      "TargetCss": [
+        "css/colores-steam.css",
+        "css/base.css",
+        "css/avisos.css"
+      ],
+      "TargetJs": "js/ajustes.js"
+    },
+    {
+      "MatchRegexString": ".friendsui-container",
+      "TargetCss": [
+        "css/colores-steam.css",
+        "css/base.css",
+        "css/amigos.css"
+      ],
+      "TargetJs": "js/ajustes.js"
+    },
+    {
+      "MatchRegexString": "^SP Overlay: ",
+      "TargetCss": [
+        "css/colores-steam.css",
+        "css/base.css",
+        "css/menus.css",
+        "css/juego.css"
+      ],
+      "TargetJs": "js/ajustes.js"
+    },
+    {
+      "MatchRegexString": ".ModalDialogPopup",
+      "TargetCss": [
+        "css/colores-steam.css",
+        "css/base.css",
+        "css/anadir.css",
+        "css/juego.css"
+      ],
+      "TargetJs": "js/ajustes.js"
+    },
+    {
+      "MatchRegexString": ".FullModalOverlay",
+      "TargetCss": [
+        "css/colores-steam.css",
+        "css/base.css",
+        "css/anadir.css"
+      ],
+      "TargetJs": "js/ajustes.js"
+    },
+    {
+      "MatchRegexString": ".sLdtmSh8EWA-",
+      "TargetCss": [
+        "css/entrada.css"
+      ]
+    },
+    {
+      "MatchRegexString": ".kBIL-0iNhLM-",
+      "TargetCss": [
+        "css/bigpicture.css"
+      ],
+      "TargetJs": "js/bigpicture.js"
+    },
+    {
+      "MatchRegexString": "^https://store\\.steampowered\\.com(/.*)?",
+      "TargetCss": [
+        "css/colores-tienda.css",
+        "css/web.css"
+      ]
+    },
+    {
+      "MatchRegexString": "^https://steamcommunity\\.com(?!/(market|tradeoffer|login|openid|mobileconf|.*/tradeoffers))(/.*)?",
+      "TargetCss": [
+        "css/colores-comunidad.css",
+        "css/web.css",
+        "css/comunidad.css"
+      ]
+    },
+    {
+      "MatchRegexString": "^https://(store\\.steampowered|steamcommunity)\\.com(/.*)?",
+      "TargetJs": [
+        "js/atras.js",
+        "js/web.js"
+      ]
+    }
+  ]
+}

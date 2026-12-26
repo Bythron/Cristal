@@ -1,0 +1,40 @@
+/* Ficha del juego: arte, barra de cristal con Jugar, enlaces y tarjetas. */
+html body .xJCu416q0eo-{background:var(--cr-fondo)!important}
+html body .gQL2XzFZqMo-{margin:0 16px;padding:12px 16px!important;border-radius:26px;background:var(--cr-cristal)!important;-webkit-backdrop-filter:blur(28px) saturate(1.8);backdrop-filter:blur(28px) saturate(1.8);box-shadow:inset 0 0 0 1px var(--cr-borde),var(--cr-sombra)}
+html body ._1SWAgrbh1FA-.nXL8r1X8zLo-,html body .Lh7dHPO6x9M- ._1SWAgrbh1FA-{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html body .gQL2XzFZqMo- .uTs6uvkNsJc-{text-transform:none!important;letter-spacing:0!important;color:var(--cr-suave)!important}
+html body .gQL2XzFZqMo- ._2a1N51LfkC0-{color:var(--cr-texto)!important;font-weight:600}
+
+/* Jugar, Instalar, Actualizar */
+html body .KdVXoRuMVqo-.ucMtLnTJ6s4-{border-radius:23px}
+html body ._9gONNZuvStI- .KdVXoRuMVqo-.ucMtLnTJ6s4-{border-radius:23px 6px 6px 23px}
+html body .HAmKIz4fv-I-.ucMtLnTJ6s4-{border-radius:6px 23px 23px 6px;width:34px;margin-left:2px}
+html body :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-{background:var(--cr-azul)!important;color:#fff!important}
+html body :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4-:hover{background:var(--cr-azul-2)!important}
+html body :not(._8cNcWBbOI1g-)>.ucMtLnTJ6s4- svg{color:#fff!important;fill:#fff!important}
+html body :not(._8cNcWBbOI1g-)>.KdVXoRuMVqo- .YlC8r-Sh-6g-{color:#fff!important}
+html body .KdVXoRuMVqo- .YlC8r-Sh-6g-{text-transform:none!important;letter-spacing:-.01em!important;font-weight:600!important;font-size:17px}
+html body ._8cNcWBbOI1g->.ucMtLnTJ6s4-{background:var(--cr-relleno)!important}
+
+/* Administrar, información y favorito */
+html body ._9bDYflwE-1c-{border-radius:50%;background-color:var(--cr-relleno)!important}
+html body ._9bDYflwE-1c-:hover{background-color:var(--cr-relleno-2)!important}
+
+/* Enlaces: Página de la tienda, Guías, Workshop… */
+html body .dK5e9X-GnA8->div{background:transparent!important;border-image:none!important;box-shadow:none!important}
+html body .uvXRQ054wNo- ._3SZtknmYAk4-{border-radius:16px}
+html body .uvXRQ054wNo- ._3SZtknmYAk4-:hover{background:var(--cr-relleno)!important}
+html body .uvXRQ054wNo- .ZoCZEWLduxk-{color:var(--cr-texto)!important;font-weight:500}
+
+/* Tarjetas de la derecha y actividad */
+html body .EbDIB4Z1fD4-.zWuReAvfrRg-,html body .EbDIB4Z1fD4-.UYn9R04LdYY-{border:none!important;border-image:none!important;border-radius:16px;background:var(--cr-tarjeta)!important;box-shadow:none!important;overflow:hidden}
+html body .xHIANR30EtQ-{border-radius:12px;background:var(--cr-tarjeta)!important;box-shadow:none!important}
+html body .gD19oc1L2Rg- .gD19oc1L2Rg-{border-radius:16px;overflow:hidden}
+html body .gD19oc1L2Rg- .jxUdB556VLE-{border:none!important;border-image:none!important;border-radius:14px;background:var(--cr-tarjeta)!important;box-shadow:none!important}
+html body .BGEtRLmyj4E- .l03g-bF3byg-{text-transform:none!important;letter-spacing:0!important;font-weight:600;color:var(--cr-suave)!important}
+html body .BGEtRLmyj4E- .l03g-bF3byg- .Hs72YL4Rnhk-{background:var(--cr-linea)!important}
+html body ._40ouJlAkkgI-{border-radius:12px}
+html body .HFPHZR2OIsY-{border-radius:6px}
+html body .l7lg4qCRHE8-{border:none!important;border-radius:11px}
+/* El nombre va sobre el arte: siempre blanco, también en modo claro. */
+html body .jwmOqyEZJ3c-{color:#fff!important}

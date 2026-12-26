@@ -1,0 +1,21 @@
+/* Lista de amigos y chat. */
+html body :is(.friendlistListContainer,.chatDialogs,.friendListHeaderContainer){background:var(--cr-fondo)!important}
+html body .friendListHeaderContainer{box-shadow:none!important}
+html body .currentUserContainer .statusHeaderGlow{display:none}
+html body .currentUserContainer{border-bottom-color:var(--cr-linea)!important}
+html body .FriendsListContent .friendGroup{background:transparent!important;border-top-color:var(--cr-linea)!important}
+html body .friendGroup .groupName{text-transform:none!important;letter-spacing:0!important;font-weight:600;color:var(--cr-suave)!important}
+html body .socialListTab{text-transform:none!important;letter-spacing:0!important;color:var(--cr-suave)!important}
+html body .friendlistListContainer .friend{border-radius:10px;margin-inline:6px}
+html body .friendlistListContainer .friend:hover{background:var(--cr-relleno)!important}
+html body :is(.friend,.currentUserContainer,.ChatSpeaker) :is(img.avatar,.avatarHolder>img:not(.avatarFrame img)){border-radius:50%}
+html body .quickAccessFriends .favoriteElement{border-radius:12px}
+
+/* Conversación con burbujas */
+html body .chatWindow{background:var(--cr-tarjeta)!important}
+html body .chatHistory .msg.BSurIEbLTEY-:not(.timeDivision):not(.ChatMsgSlashEmote):not(:has(.chatImageContainer,iframe,video)){width:fit-content;max-width:min(78%,560px);box-sizing:border-box;padding:7px 13px!important;margin:2px 0;border-radius:17px;background:var(--cr-relleno)!important}
+html body .chatHistory .msg.isCurrentUser:not(.timeDivision):not(.ChatMsgSlashEmote):not(.EmojiOnly):not(:has(.chatImageContainer,iframe,video)){margin-inline-start:auto;background:var(--cr-azul)!important}
+html body .chatHistory .msg.isCurrentUser:not(:has(.chatImageContainer,iframe,video)) .msgText{color:#fff!important}
+html body .chatHistory .msg.isCurrentUser .msgText a{color:#fff!important;text-decoration:underline}
+html body .chatHistory .msg.EmojiOnly{background:transparent!important}
+html body .chatWindow .chatEntry textarea{border-radius:18px!important;padding-inline:14px;background:var(--cr-relleno)!important;color:var(--cr-texto)!important;box-shadow:none!important;border:none!important}

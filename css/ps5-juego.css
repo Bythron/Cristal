@@ -1,0 +1,55 @@
+/* Página del juego en Big Picture al estilo PS5: dibujo a toda pantalla, logo, botón grande y datos en una línea */
+html body .BasicUI .aqfOaplliDM-{--m:4.5vw;--pie:calc(40px + 58px);--abajo:23vh}
+html body .BasicUI .shMQ9aPAAXY-.xJCu416q0eo-{background:#0b0b0d}
+/* dibujo */
+html body .BasicUI .aqfOaplliDM- .i9KcRmbfbvg-{height:calc(100vh - var(--pie))!important;overflow:hidden}
+html body .BasicUI .RNf0uXjyRKw- .aqfOaplliDM- .i9KcRmbfbvg-{height:100vh!important}
+html body .BasicUI .aqfOaplliDM- .oAbYPcN6xMk-:not(.ArI6ZTmOyrU-):not(.EqH7klwhYE0-){object-fit:cover;object-position:50% 25%}
+html body .BasicUI .aqfOaplliDM- .oAbYPcN6xMk-.ArI6ZTmOyrU-{display:none}
+html body .BasicUI .aqfOaplliDM- .rzNYjeGJ-u8-::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#0b0b0d 0,#0b0b0dcc 16%,#0b0b0d66 36%,#0000 62%),linear-gradient(90deg,#0009 0,#0000 48%)}
+/* logo: siempre abajo a la izquierda, encima del botón */
+html body .BasicUI .aqfOaplliDM- .C-aKiFBaz1Q-{inset:0}
+html body .BasicUI .aqfOaplliDM- .i9KcRmbfbvg- .nE-LwRJzvNM-{height:100%}
+html body .BasicUI .aqfOaplliDM- .qmSsmzf9b4E-{left:var(--m)!important;top:auto!important;bottom:calc(var(--abajo) + 1vh);width:38vw!important;height:25vh!important}
+html body .BasicUI .aqfOaplliDM- .qmSsmzf9b4E- .MDlRNe2WCnA-{position:absolute;inset:0!important;margin:0!important;width:100%;height:100%;object-fit:contain;object-position:0 100%!important;filter:drop-shadow(0 4px 18px #000a)}
+/* lo de abajo sube encima del dibujo; las pestañas quedan justo al final */
+html body .BasicUI .aqfOaplliDM- .tDK2Pg6-zpk-{margin-top:calc(var(--abajo)*-1);position:relative}
+html body .BasicUI .aqfOaplliDM- .FxbXgQP6ze4-{background:transparent!important;display:flex;flex-direction:column;min-height:calc(var(--abajo) + 100vh - 40px)}
+html body .BasicUI .aqfOaplliDM- .FxbXgQP6ze4->.hKFZHHtKR24-{margin-top:auto;flex:none;background:#0b0b0d}
+html body .BasicUI .aqfOaplliDM- .k18sWxCDbgs-{background-color:#0b0b0d}
+html body .BasicUI .aqfOaplliDM- .XzQVNZx-stM-{padding:2vh var(--m) 0}
+html body .BasicUI .aqfOaplliDM- .wQlggxDDlMM-{gap:1.4vh;justify-content:flex-start}
+/* botón grande: blanco cuando está elegido */
+html body .BasicUI .aqfOaplliDM- ._6zRTHazBDxM-{height:7.4vh;min-width:25vw;background:transparent;border-radius:3.7vh;gap:.6vh}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-{background:#ffffff33!important;-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);transition:background .15s,color .15s,transform .15s}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-.KdVXoRuMVqo-{justify-content:center;border-radius:3.7vh!important;padding:0 3vh}
+html body .BasicUI .aqfOaplliDM- ._9gONNZuvStI- .ucMtLnTJ6s4-.KdVXoRuMVqo-{border-radius:3.7vh 1vh 1vh 3.7vh!important}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-.HAmKIz4fv-I-{border:0;width:5vh;border-radius:1vh 3.7vh 3.7vh 1vh!important;justify-content:center}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4- .YlC8r-Sh-6g-{font-size:2.5vh;line-height:1.2;font-weight:600;letter-spacing:-.01em;color:inherit!important}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-.KdVXoRuMVqo- svg{width:2.6vh;height:2.6vh;margin-right:1.4vh}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-:is(:hover,:focus,.gpfocus),html body .BasicUI .aqfOaplliDM- .ylRSLFomuFU- .ucMtLnTJ6s4-:is(:hover,.Focusable:focus):not(.HAmKIz4fv-I-){background:#fff!important;color:#111!important}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-:is(:focus,.gpfocus){box-shadow:0 0 0 3px #0006,0 0 0 6px #fff}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-:is(:hover,:focus,.gpfocus) svg,html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-:is(:hover,:focus,.gpfocus) svg *{color:#111}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-:is(:hover,:focus,.gpfocus) svg{fill:#111}
+html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-::after{display:none!important}
+/* botones redondos (mando y ajustes) */
+html body .BasicUI .aqfOaplliDM- .XsaXvMN2zqk-{gap:1.4vh}
+html body .BasicUI .aqfOaplliDM- ._97yCnK7DYb8-{margin:0}
+html body .BasicUI .aqfOaplliDM- ._9bDYflwE-1c-{width:7.4vh;height:7.4vh;margin:0;border:0;border-radius:50%!important;background:#ffffff33;-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6)}
+html body .BasicUI .aqfOaplliDM- ._9bDYflwE-1c- svg{width:3vh;height:3vh}
+html body .BasicUI .aqfOaplliDM- ._9bDYflwE-1c-:is(:hover,:focus,.gpfocus){background:#fff;color:#111}
+html body .BasicUI .aqfOaplliDM- ._9bDYflwE-1c-:is(:focus,.gpfocus){box-shadow:0 0 0 3px #0006,0 0 0 6px #fff}
+html body .BasicUI .aqfOaplliDM- ._9bDYflwE-1c-:is(:hover,:focus,.gpfocus) svg{fill:#111;color:#111}
+/* datos */
+html body .BasicUI .aqfOaplliDM- .r-2mVh4ikSM-{overflow:visible;padding-inline:2.4vh;text-shadow:0 1px 8px #000c}
+html body .BasicUI .aqfOaplliDM- .r-2mVh4ikSM- .DX26wbzR1iU-{gap:4vh}
+html body .BasicUI .aqfOaplliDM- .uTs6uvkNsJc-{font-size:1.75vh;line-height:1.4;font-weight:500;text-transform:none;letter-spacing:0;color:#ffffffb8}
+html body .BasicUI .aqfOaplliDM- ._2a1N51LfkC0-{font-size:2.1vh;line-height:1.35;font-weight:600}
+/* nube: una línea discreta bajo el botón */
+html body .BasicUI .aqfOaplliDM- ._705czaYU-Ik-{justify-content:flex-start;align-self:flex-start;margin:1.6vh var(--m) 0;padding:.4vh 1.4vh .4vh 0;border-radius:1.6vh;overflow:visible;opacity:.8}
+html body .BasicUI .aqfOaplliDM- ._705czaYU-Ik-::before,html body .BasicUI .aqfOaplliDM- ._705czaYU-Ik-::after{display:none}
+html body .BasicUI .aqfOaplliDM- ._3mmwkeZuHuQ-{font-size:1.7vh;font-weight:500;text-transform:none;letter-spacing:0}
+@media (prefers-reduced-transparency:reduce){html body .BasicUI .aqfOaplliDM- :is(.ucMtLnTJ6s4-,._9bDYflwE-1c-){-webkit-backdrop-filter:none;backdrop-filter:none;background-color:#4a4a50!important}}
+/* orden a la vista: botón, redondos y luego los datos (los datos no se pueden seleccionar) */
+html body .BasicUI .aqfOaplliDM- .wQlggxDDlMM->.r-2mVh4ikSM-{order:2}
+@media (prefers-reduced-motion:reduce){html body .BasicUI .aqfOaplliDM- .ucMtLnTJ6s4-{transition:none}}

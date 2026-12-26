@@ -1,0 +1,46 @@
+/* Cristal: colores base, letra y controles comunes. */
+html:root{
+  color-scheme:light dark;
+  --cr-letra:-apple-system,BlinkMacSystemFont,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;
+  --cr-fondo:light-dark(#f2f2f6,#1b1b1d);
+  --cr-tarjeta:light-dark(#ffffff,#2a2a2d);
+  --cr-texto:light-dark(#1d1d1f,#f5f5f7);
+  --cr-suave:light-dark(#5c5c62,#b4b4ba);
+  --cr-linea:light-dark(#00000017,#ffffff1f);
+  --cr-relleno:light-dark(#76768024,#8c8c9642);
+  --cr-relleno-2:light-dark(#76768038,#8c8c965c);
+  --cr-cristal:light-dark(#fafafcd1,#26262abd);
+  --cr-borde:light-dark(#ffffffe6,#ffffff29);
+  --cr-azul:light-dark(#0066d6,#0a6fe0);
+  --cr-azul-2:light-dark(#0059bd,#2b86ee);
+  --cr-enlace:light-dark(#0060cc,#6cb4ff);
+  --cr-sombra:0 6px 18px light-dark(#0000001f,#00000059);
+}
+html body,html body :is(div,span,a,p,button,input,textarea,select,label,h1,h2,h3,h4,h5,li,td,th){font-family:var(--cr-letra)!important}
+html body :is(code,pre,code *,pre *){font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace!important}
+html body{-webkit-font-smoothing:antialiased}
+
+/* Botones */
+html body .DialogButton{border-radius:18px;letter-spacing:0;text-transform:none;font-weight:500}
+html body .DialogButton.Primary:not(.Disabled):not(:disabled){background:var(--cr-azul)!important;color:#fff!important}
+html body .DialogButton.Primary:not(.Disabled):not(:disabled):hover{background:var(--cr-azul-2)!important}
+html body .DialogButton.Secondary:not(.Disabled):not(:disabled){background:var(--cr-relleno)!important;color:var(--cr-texto)!important}
+html body .DialogButton.Secondary:not(.Disabled):not(:disabled):hover{background:var(--cr-relleno-2)!important}
+
+/* Campos */
+html body :is(input.DialogInput,textarea.DialogInput,.DialogTextInputBase){border-radius:10px;box-shadow:none!important}
+html body .DialogDropDown{border-radius:10px;box-shadow:none!important}
+html body :focus-visible{outline-color:var(--cr-azul)}
+
+/* Títulos de ventanas de diálogo, sin mayúsculas forzadas */
+html body :is(.DialogHeader,.DialogSubHeader,.SettingsDialogSubHeader,.DialogControlsSectionHeader){text-transform:none!important;letter-spacing:-.01em!important;font-weight:700!important;color:var(--cr-texto)!important}
+/* Lista lateral de Parámetros y Propiedades */
+html body .OrbQbwXDhqM- .rB0bL-tvRQQ-{border-radius:9px;margin-inline:6px}
+html body .OrbQbwXDhqM- .rB0bL-tvRQQ-.mSrabfQ3MsQ-{background:var(--cr-azul)!important}
+html body .OrbQbwXDhqM- .rB0bL-tvRQQ-.mSrabfQ3MsQ- *{color:#fff!important}
+
+/* Barras de desplazamiento finas */
+html body ::-webkit-scrollbar{width:10px;height:10px;background:transparent!important}
+html body ::-webkit-scrollbar-track,html body ::-webkit-scrollbar-corner{background:transparent!important}
+html body ::-webkit-scrollbar-thumb{background-color:var(--cr-relleno-2)!important;border:2px solid transparent!important;background-clip:padding-box!important;border-radius:8px!important}
+@media (prefers-reduced-transparency:reduce){html:root{--cr-cristal:var(--cr-tarjeta)}}

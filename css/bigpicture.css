@@ -1,0 +1,43 @@
+/* Big Picture: siempre oscuro, piezas grandes y redondas, foco claro con el mando. */
+html:root{color-scheme:only dark}
+html body .BasicUI,html body.BasicUI{--gpBackground-LightSofter:#5a5a63;--gpBackground-LightSoft:#48484f;--gpBackground-LightMedium:#3c3c42;--gpBackground-LightHard:#8e8e95;--gpBackground-DarkSoft:#2a2a2e;--gpBackground-DarkMedium:#222226;--gpBackground-DarkHard:#1b1b1d;--gpCorner-Small:10px;--gpCorner-Medium:16px;--gpCorner-Large:22px;--gpColor-Blue:#2f8bf5}
+html body .BasicUI ._8yMpZzQWXLQ-,html body .BasicUI ._8yMpZzQWXLQ- img,html body .BasicUI .wtOWS2NgsTY-{border-radius:16px!important}
+html body .BasicUI .ucMtLnTJ6s4-.KdVXoRuMVqo-{border-radius:26px 8px 8px 26px!important}
+html body .BasicUI .ucMtLnTJ6s4-.HAmKIz4fv-I-{border-radius:8px 26px 26px 8px!important}
+html body .BasicUI .ucMtLnTJ6s4-.Focusable:focus::after{border-radius:inherit!important}
+html body .BasicUI .ylRSLFomuFU- .ucMtLnTJ6s4-:is(:hover,.Focusable:focus):not(.HAmKIz4fv-I-){background:linear-gradient(180deg,#2f8bf5,#0a6fe0)!important}
+html body .BasicUI :is(._9bDYflwE-1c-,.siSYy2HF6x4-){border-radius:22px!important}
+html body .BasicUI .BkYwzsc5k-w-{border-radius:18px!important;background:#ffffff1f!important}
+html body .BasicUI :is(.EbDIB4Z1fD4-.zWuReAvfrRg-,.xHIANR30EtQ-,.gBdJVA30Ado-,.gD19oc1L2Rg- .jxUdB556VLE-,.yayQUvZlsGE- .z4fNsCaK-Mc-){border-radius:20px!important;background:linear-gradient(180deg,#5a5a6452,#26262b94)!important;box-shadow:inset 0 1px 0 #ffffff33!important}
+html body :is(.BasicUI,.GamepadMode) button.DialogButton{border-radius:20px!important}
+html body :is(.BasicUI,.GamepadMode) :is(input.DialogInput,.DialogDropDown){border-radius:14px!important}
+html body .cTzdmBsj0u8-{border-radius:0 28px 28px 0;background:linear-gradient(180deg,#46464e9e,#1e1e22b8)!important;-webkit-backdrop-filter:blur(40px) saturate(1.8);backdrop-filter:blur(40px) saturate(1.8);box-shadow:inset 0 1px 0 #ffffff33}
+html body .BasicUIContextMenu ._6Ymd3Ej4NCU-,html body .BasicUIContextMenu .OTYVuJUC6q4-{border-radius:18px!important}
+html body .BasicUI .xfGCvZ43jJQ-{background:linear-gradient(#0009,transparent)!important}
+/* Letra y menú lateral */
+html body.kBIL-0iNhLM-,html body.kBIL-0iNhLM- :is(div,span,a,p,button,input,label,h1,h2,h3){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif!important}
+/* cada botón va en una caja fija de 240px (.kT2EQLNh0vw-): el margen va en ella, no en el menú */
+html body .cTzdmBsj0u8-:not(.sqoqMrIC9GY-){border-radius:0 28px 0 0}
+html body .cTzdmBsj0u8-:not(.sqoqMrIC9GY-) .kT2EQLNh0vw-{box-sizing:border-box;padding-inline:10px;overflow:visible}
+html body .cTzdmBsj0u8- .K8qCeOKfwRI-{border-radius:14px;box-sizing:border-box}
+html body .cTzdmBsj0u8-:not(.sqoqMrIC9GY-) .K8qCeOKfwRI-{padding:0 12px 0 14px;transform-origin:50%}
+html body .cTzdmBsj0u8-:not(.sqoqMrIC9GY-) .K8qCeOKfwRI-:hover{background:#ffffff24}
+html body .cTzdmBsj0u8-:not(.sqoqMrIC9GY-) .K8qCeOKfwRI-.WgvoAYtkUc0-{transform:none;animation:none!important;background:linear-gradient(180deg,#2f8bf5,#0a6fe0)!important}
+html body .cTzdmBsj0u8-:not(.sqoqMrIC9GY-) .K8qCeOKfwRI-.WgvoAYtkUc0-:focus{transform:scale(1.03);box-shadow:0 0 0 2px #ffffffd9}
+html body .cTzdmBsj0u8-:not(.sqoqMrIC9GY-) .K8qCeOKfwRI- .qoFVlqx8dbI-{display:none}
+html body .cTzdmBsj0u8- .d0o5myY7dEI-{height:1px;background:#ffffff24}
+/* El menú (MainMenu) y el panel rápido (QuickAccess) son ventanas aparte, sin .BasicUI en el body */
+html body #browserview_target,html body #browserview_target :is(div,span,a,p,button,input,label,h1,h2,h3){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif!important}
+/* Panel rápido */
+html body .QC-urYkMmYw-{background:linear-gradient(180deg,#2c2c30,#1b1b1d)!important}
+html body :is(.BasicUI .vAH3wKorak0-,#browserview_target) .QC-urYkMmYw-{border-radius:28px 0 0 28px;box-shadow:inset 0 1px 0 #ffffff33}
+html body .ldDpFgRYF7Q-{background:transparent!important;box-shadow:none!important;text-transform:none!important;letter-spacing:-.01em!important}
+html body .TjZx2D7-FNc-{border-radius:14px}
+html body .TjZx2D7-FNc-.B6ml0O2d8aA-:not(.gmqvVUzQ-RM-){background:#0a6fe0!important;color:#fff!important}
+/* Parámetros */
+html body .phRmOfd9fks-{background-color:#1b1b1de6!important}
+html body .IPKWJkwOuVw-{border-radius:14px}
+html body .IPKWJkwOuVw-.XYpNTpLI-7Q-{text-transform:none!important;letter-spacing:0!important}
+html body .S6BCirrnYl4-{background:#ffffff24}
+/* Filas de la cuenta y de Parámetros */
+html body .BasicUI .kwxrGJQL5-4-.-ELZx7BKnW4-{border-radius:18px}

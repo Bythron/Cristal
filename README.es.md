@@ -1,0 +1,61 @@
+# Cristal
+
+Un aspecto tranquilo y de cristal para Steam, inspirado en macOS. Para [Millennium](https://steambrew.app/).
+
+[Read in English](README.md)
+
+![Cristal en modo oscuro y claro](images/header.png)
+
+Las capturas usan juegos y amigos inventados.
+
+## Qué trae
+
+**Un aspecto nuevo**
+- Modo claro y oscuro según tu sistema, siete colores y un cristal que se puede quitar.
+- El mismo estilo en la Biblioteca, la Tienda, la Comunidad, los amigos, los menús y los avisos.
+- Un inicio estilo consola en Big Picture.
+
+**Herramientas en la Biblioteca**
+- **Buscar de todo:** pulsa ⌘K o Ctrl+K para encontrar juegos, colecciones y ajustes.
+- **¿A qué juego hoy?** Elige según lo que te apetezca y tus amigos.
+- **Cazar logros:** los que tienes más cerca.
+- **Juegos gratis:** juegos de pago que hoy te puedes quedar gratis en Steam y Epic.
+- **Cambios:** avisa si tus juegos tienen versión nueva o de prueba.
+- **Familia:** juegos de tu familia de Steam que no has probado.
+- **Rayos X:** jugadores ahora, tamaño, partidas en la nube, versiones de prueba y más.
+- **Versiones:** prepara la orden de la consola de Steam para bajar una versión antigua de un juego tuyo.
+
+**En la Tienda**
+- ¿Es buen precio? Compara el de hoy con el más bajo que se ha visto.
+- ¿Va en mi Mac, PC o Linux?
+
+## Instalar
+
+1. Instala [Millennium](https://steambrew.app/).
+2. Descarga este repositorio y pon su carpeta, con el nombre `Cristal`, en la carpeta `themes` de Millennium.
+3. En Steam, abre los ajustes de Millennium, elige Cristal y reinicia Steam.
+
+Los colores y las herramientas se cambian en **Personalizar**, en el inicio de la Biblioteca.
+
+## Antes de instalar
+
+- Está hecho y usado en macOS con chip de Apple. Tiene reglas para Windows, pero **aún no se ha probado en un Windows o Linux de verdad**.
+- Una actualización de Steam puede estropear partes del tema hasta que se arregle.
+- Las versiones antiguas pueden no funcionar online y ocupar mucho.
+
+## Privacidad
+
+Cristal no tiene servidor, seguimiento ni anuncios. Los ajustes se quedan en tu ordenador. Nunca envía tu cuenta, tu nombre ni tus amigos. Algunas herramientas piden datos a servicios públicos que, como cualquier web, ven tu dirección IP:
+
+| Servicio | Para qué | Qué recibe |
+|---|---|---|
+| Augmented Steam | Duración, jugadores y precios | El número del juego. Para precios, también tu país |
+| steamcmd.net | Cambios y Versiones | Los números de hasta 20 juegos instalados o recientes, cada 6 horas |
+| GamerPower | Juegos gratis de Epic | Nada sobre ti |
+| Steam | Juegos gratis y si una compra nueva era gratis | Números de juego |
+
+La lista de juegos gratis se actualiza cada 3 horas, más o menos, con Steam abierto.
+
+## Licencia y créditos
+
+Los créditos están en el [README en inglés](README.md#credits) y la licencia en [LICENSE.md](LICENSE.md). No está hecho ni aprobado por Valve ni Apple.

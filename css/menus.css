@@ -1,0 +1,8 @@
+/* Menús: los de la barra, los del botón derecho y los de dentro de Steam. */
+html:root{--cr-azul-luz:light-dark(#1f7fee,#2f8bf5)}
+html body.DesktopUI .JFSzUCtMXFw-,html body .DesktopUI .JFSzUCtMXFw-{padding:7px!important;border-radius:16px;background:linear-gradient(180deg,light-dark(#fdfdfe,#3a3a40),light-dark(#f3f3f6,#29292d))!important;box-shadow:inset 0 1px 0 light-dark(#fff,#ffffff42),inset 0 0 0 1px light-dark(#0000001a,#ffffff1f)!important}
+html body.DesktopUI .YdiQsZuXg2E-{background:transparent!important;border:none!important;box-shadow:none!important}
+html body.DesktopUI ._76JQCA2LSJ0-{padding:8px 14px;border-radius:11px;font-size:13.5px;font-weight:500;text-transform:none!important;letter-spacing:0;color:var(--cr-texto)!important}
+html body.DesktopUI ._76JQCA2LSJ0-:not(.disabled):is(:hover,._1Zkw8Hwe0PE-){background:linear-gradient(180deg,var(--cr-azul-luz),var(--cr-azul))!important;box-shadow:inset 0 1px 0 #ffffff59;color:#fff!important}
+html body.DesktopUI ._76JQCA2LSJ0-:not(.disabled):is(:hover,._1Zkw8Hwe0PE-) *{color:#fff!important}
+html body.DesktopUI ._76JQCA2LSJ0-.disabled{color:var(--cr-suave)!important;opacity:.6}
