@@ -37,7 +37,7 @@ html body .TeJUR2Ktcfk->svg.qMSrq2IijdQ-:nth-child(2){left:calc(var(--cr-flechas
 html body .TeJUR2Ktcfk->svg.qMSrq2IijdQ- path{d:path("M5.2 1.8 11.4 8l-6.2 6.2");fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 html body .TeJUR2Ktcfk->svg.qMSrq2IijdQ-._5hglBjKinkc-:hover{background:var(--cr-relleno-2)}
 html body .TeJUR2Ktcfk->svg.qMSrq2IijdQ-.bCgE577BMXA-{color:var(--cr-suave)!important;opacity:.45}
-html body .TeJUR2Ktcfk-::before{content:"";position:absolute;z-index:-1;left:calc(var(--cr-flechas) - 3px);width:78px;top:15px;height:34px;border-radius:17px;background:var(--cr-relleno);box-shadow:inset 0 1px 0 light-dark(#ffffffb3,#ffffff2b)}
+html body .TeJUR2Ktcfk-::before{content:"";position:absolute;z-index:-1;left:calc(var(--cr-flechas) - 3px);width:78px;top:14px;height:36px;border-radius:18px;background:var(--cr-vidrio);box-shadow:var(--cr-filo)}
 
 /* Botones de la ventana (Mac): dentro de la lista, sin pisar su borde */
 html body ._8rokD7RzR4Q- .oLRWSnXHl10- ._4YWFTMJvaL0-{position:absolute;z-index:5;left:24px;top:22px;flex:none;width:64px;height:20px;margin:0}
@@ -49,11 +49,20 @@ html body ._8rokD7RzR4Q- ._4YWFTMJvaL0- .title-bar-actions{margin:0!important;pa
 html body .TeJUR2Ktcfk->div{box-sizing:border-box;height:52px!important;margin-block:4px;display:flex;align-items:center}
 
 /* Windows y Linux: la fila de menús de Steam va arriba y la barra debajo */
-html:root:has(.d6lC1DgobB8-:not(._8rokD7RzR4Q-)){--cr-barra:92px;--cr-flechas:20px}
+html:root:has(.d6lC1DgobB8-:not(._8rokD7RzR4Q-)){--cr-barra:92px;--cr-flechas:13px}
 html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .oLRWSnXHl10-{height:36px}
 html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .AvYYV-KXj-0-{height:60px;min-height:60px;margin-top:32px}
 html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .lTKivHuJlDM-{height:32px}
 html body:has(.d6lC1DgobB8-:not(._8rokD7RzR4Q-)) .jsz9DAW75D8-{margin-top:var(--cr-barra);height:calc(100% - var(--cr-barra) - 10px);padding-top:14px}
+
+/* Windows: la sección es hija directa y mide 52px (así su menú abre en su sitio); el azul se pinta solo en los 32px del centro */
+html body .TeJUR2Ktcfk->div._9i6wly5eFP8-{border-block:10px solid transparent;border-radius:16px/26px;background-clip:padding-box!important;box-shadow:none!important}
+html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .TeJUR2Ktcfk-::after{top:10px}
+html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .TeJUR2Ktcfk-::before{top:12px}
+html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .TeJUR2Ktcfk->svg.qMSrq2IijdQ-{top:16px}
+html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .title-area{inset:0 0 auto;height:36px;min-height:36px;align-items:center}
+html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) ._4YWFTMJvaL0-{align-self:flex-start}
+html body .d6lC1DgobB8-:not(._8rokD7RzR4Q-) .title-area-icon:not(:hover) svg :is(line,rect,polyline){stroke:var(--cr-texto)!important}
 
 /* Ventana sin foco: como en macOS, el azul y los botones se apagan. Solo en la Biblioteca: en la Tienda, Steam da por
    inactiva su ventana aunque la estés usando */
@@ -64,9 +73,21 @@ html body .TeJUR2Ktcfk->div,html body .sVA9AvgOey4-{transition:opacity .2s}
 html body:has(.XE0-5ReyAJc->.Bxv-rzq11qA-:not([style*="none"])):not(:has(.WindowFocus)):has(.d6lC1DgobB8- .TitleBar) .sVA9AvgOey4-{opacity:.86}
 
 /* Avisos y cuenta, a la derecha */
-html body .lTKivHuJlDM-{position:relative;z-index:2;height:40px;margin:0 16px 0 0!important;padding:0 6px;gap:2px;border-radius:20px;background:var(--cr-vidrio);-webkit-backdrop-filter:var(--cr-lente);backdrop-filter:var(--cr-lente);box-shadow:var(--cr-filo)}
+html body .lTKivHuJlDM-{position:relative;z-index:2;height:40px;margin:0 16px 0 0!important;padding:0 5px;gap:2px;border-radius:20px;background:var(--cr-vidrio);-webkit-backdrop-filter:var(--cr-lente);backdrop-filter:var(--cr-lente);box-shadow:var(--cr-filo)}
 html body .VqBHOVNze5M-{max-height:30px;height:30px;padding:0 12px 0 3px;border-radius:15px;gap:7px;background:transparent!important;font-size:13px}
 html body .VqBHOVNze5M-:hover{background:var(--cr-relleno-2)!important}
+
+/* Iconos de la cápsula: redondos, iguales y sin burbuja; la cuenta va al final */
+html body .lTKivHuJlDM- .VqBHOVNze5M-{margin:0}
+html body .lTKivHuJlDM->:is(.VqBHOVNze5M-,:has(.VqBHOVNze5M-)){order:9;margin-inline-start:4px}
+html body .lTKivHuJlDM- ._56LqNWkTRfo-{height:auto;margin:0}
+html body .lTKivHuJlDM- ._3pKfin8hHyw-:is(.g6Q-3IUe2mE-,.NrXJnE7n0oc-,.W0GGATzCRKQ-,._-7-qiduVay0-,.ziPcljHzxAg-){position:relative;box-sizing:border-box;width:30px;min-width:30px;height:30px;min-height:30px;margin:0!important;padding:0!important;justify-content:center;align-items:center;border-radius:50%}
+html body .lTKivHuJlDM- ._3pKfin8hHyw-:is(.g6Q-3IUe2mE-:not(.NDV3d-VNTxA-),.NrXJnE7n0oc-:not(.EsVz4cR6b1w-),.W0GGATzCRKQ-:not(.Z-q2ktEQ3qk-),._-7-qiduVay0-,.ziPcljHzxAg-:not(.WRfcJGgN0rE-)){background:transparent!important}
+html body .lTKivHuJlDM- ._3pKfin8hHyw-:is(.g6Q-3IUe2mE-:not(.NDV3d-VNTxA-),.NrXJnE7n0oc-:not(.EsVz4cR6b1w-),.W0GGATzCRKQ-:not(.Z-q2ktEQ3qk-),._-7-qiduVay0-,.ziPcljHzxAg-:not(.WRfcJGgN0rE-)):hover{background:var(--cr-relleno-2)!important}
+html body .lTKivHuJlDM- ._3pKfin8hHyw-:is(.g6Q-3IUe2mE-.NDV3d-VNTxA-,.NrXJnE7n0oc-.EsVz4cR6b1w-){background:linear-gradient(180deg,var(--cr-azul-luz),var(--cr-azul))!important}
+html body .lTKivHuJlDM- ._3pKfin8hHyw-:is(.g6Q-3IUe2mE-,.NrXJnE7n0oc-,.W0GGATzCRKQ-,._-7-qiduVay0-,.ziPcljHzxAg-) .JWXZwNncFjE-{position:static;width:17px;height:17px;padding:0;margin:0;color:var(--cr-texto)!important}
+html body .lTKivHuJlDM- ._3pKfin8hHyw-.NrXJnE7n0oc- .JWXZwNncFjE-._36RSrgerwls-{position:relative;width:18px;height:18px}
+html body .lTKivHuJlDM- ._3pKfin8hHyw-:is(.g6Q-3IUe2mE-.NDV3d-VNTxA-,.NrXJnE7n0oc-.EsVz4cR6b1w-,.W0GGATzCRKQ-.Z-q2ktEQ3qk-,.ziPcljHzxAg-.WRfcJGgN0rE-) .JWXZwNncFjE-{color:#fff!important}
 
 /* En la Biblioteca la barra flota encima del arte */
 html body .sVA9AvgOey4-:has(>.XE0-5ReyAJc->.Bxv-rzq11qA-:not([style*="none"])){position:relative}

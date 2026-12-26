@@ -39,7 +39,7 @@ Los colores y las herramientas se cambian en **Personalizar**, en el inicio de l
 
 ## Antes de instalar
 
-- Está hecho y usado en macOS con chip de Apple. Tiene reglas para Windows, pero **aún no se ha probado en un Windows o Linux de verdad**.
+- Está hecho y usado en macOS con chip de Apple. También funciona en Windows, pero **ahí solo se ha revisado el inicio de la Biblioteca**. En Linux no se ha probado.
 - Una actualización de Steam puede estropear partes del tema hasta que se arregle.
 - Las versiones antiguas pueden no funcionar online y ocupar mucho.
 

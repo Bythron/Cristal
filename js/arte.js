@@ -462,4 +462,4 @@ addEventListener('cristal-panel', panel);
 addEventListener('cristal-sorpresa', sorpresa);
 setTimeout(compras, 15000);
 setInterval(compras, 5 * 60000);
-console.log('[Cristal] 0.19.1 listo', S === window ? 'sin ventana principal' : 'con datos de Steam');
+console.log('[Cristal] 0.19.3 listo', S === window ? 'sin ventana principal' : 'con datos de Steam');

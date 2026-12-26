@@ -45,7 +45,7 @@ Change colours and turn tools on or off in **Customise**, on the Library home pa
 
 ## Good to know
 
-- Made and used on macOS with an Apple chip. It has rules for Windows, but **it has not been tested on a real Windows or Linux computer yet**.
+- Made and used on macOS with an Apple chip. It also runs on Windows, but **only the Library home page has been checked there so far**. Linux has not been tested.
 - Available in English and Spanish. Other languages see English.
 - Steam updates can break parts of the theme until it is updated.
 - Older versions may not work online, and downloads can be large.
