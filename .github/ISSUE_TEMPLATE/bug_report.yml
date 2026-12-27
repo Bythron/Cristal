@@ -1,0 +1,96 @@
+name: Bug report / Informar de un fallo
+description: Something in Cristal looks wrong or does not work. English or Spanish. / Algo se ve mal o no funciona. En inglés o español.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! You can write in **English or Spanish**. / ¡Gracias por ayudar! Puedes escribir en **inglés o español**.
+
+        This page is public. Please hide names, emails and anything private in your screenshots. / Esta página es pública: tapa nombres, correos y datos privados en las capturas.
+  - type: dropdown
+    id: system
+    attributes:
+      label: System / Sistema
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - Steam Deck
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen? / ¿Dónde pasa?
+      multiple: true
+      options:
+        - Library home / Inicio de la Biblioteca
+        - Game page / Página de un juego
+        - X-ray or Versions / Rayos X o Versiones
+        - Store / Tienda
+        - Community or profile / Comunidad o perfil
+        - Friends and chat / Amigos y chat
+        - Downloads / Descargas
+        - Big Picture
+        - Menus, top bar or notifications / Menús, barra de arriba o avisos
+        - Somewhere else / Otro sitio
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What goes wrong? / ¿Qué falla?
+      description: What you see, and what you expected to see. / Lo que ves y lo que esperabas ver.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen? / ¿Cómo puedo repetirlo?
+      placeholder: |
+        1. Open the Library
+        2. Click a game
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or video / Captura o vídeo
+      description: Drag it here. It is the fastest way to find the problem. / Arrástrala aquí. Es lo que más ayuda a encontrar el fallo.
+  - type: input
+    id: cristal
+    attributes:
+      label: Cristal version / Versión de Cristal
+      description: "Steam > Millennium settings > Themes. / Steam > ajustes de Millennium > Themes."
+      placeholder: "0.19.5"
+    validations:
+      required: true
+  - type: input
+    id: millennium
+    attributes:
+      label: Millennium version / Versión de Millennium
+      placeholder: "3.9.0"
+  - type: input
+    id: steam
+    attributes:
+      label: Steam version / Versión de Steam
+      description: "Help > About Steam. Write “beta” if you use the Steam beta. / Ayuda > Acerca de Steam. Pon «beta» si usas la beta."
+  - type: dropdown
+    id: without
+    attributes:
+      label: Does it also happen with Cristal turned off? / ¿Pasa también con Cristal apagado?
+      description: If it does, the problem is probably in Steam, Millennium or a plugin. / Si pasa, seguramente es de Steam, de Millennium o de un plugin.
+      options:
+        - "No, only with Cristal / No, solo con Cristal"
+        - "Yes / Sí"
+        - "I have not tried / No lo he probado"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else? / ¿Algo más?
+      description: Other plugins, Quick CSS, light or dark mode, screen size... / Otros plugins, Quick CSS, modo claro u oscuro, tamaño de pantalla...

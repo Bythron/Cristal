@@ -39,9 +39,34 @@ Los colores y las herramientas se cambian en **Personalizar**, en el inicio de l
 
 ## Antes de instalar
 
-- Está hecho y usado en macOS con chip de Apple. También funciona en Windows, pero **ahí solo se ha revisado el inicio de la Biblioteca**. En Linux no se ha probado.
+- Está hecho y usado en macOS con chip de Apple. También funciona en Windows, pero ahí se ha revisado mucho menos. Mira [qué está probado](#qué-está-probado).
 - Una actualización de Steam puede estropear partes del tema hasta que se arregle.
 - Las versiones antiguas pueden no funcionar online y ocupar mucho.
+
+## Qué está probado
+
+✅ Visto funcionando en un Steam de verdad. ❔ Sin confirmar: puede que funcione, pero nadie lo ha comprobado.
+
+| | macOS (0.19.3) | Windows (0.19.5) | Linux |
+|---|---|---|---|
+| Inicio de la Biblioteca y barra de arriba | ✅ | ✅ | ❔ |
+| Página de un juego | ✅ | ❔ | ❔ |
+| Rayos X | ✅ | ❔ | ❔ |
+| Tienda | ✅ | ❔ | ❔ |
+| Comunidad y perfil | ✅ | ❔ | ❔ |
+| Big Picture | ✅ | ❔ | ❔ |
+| Big Picture con mando | ❔ | ❔ | ❔ |
+| Amigos y chat | ❔ | ❔ | ❔ |
+| Descargas y Añadir un juego | ❔ | ❔ | ❔ |
+| Menú dentro del juego (Shift+Tab) | ❔ | ❔ | ❔ |
+
+Actualizado el 27 de diciembre de 2026. Lo siguiente es Windows, sin fecha fija. Si pruebas algo marcado con ❔, [cuéntame qué tal](https://github.com/Bythron/Cristal/issues/new/choose).
+
+## ¿Has encontrado un fallo?
+
+[Rellena el formulario](https://github.com/Bythron/Cristal/issues/new?template=bug_report.yml), en español o en inglés. Una captura ayuda mucho. Para ideas y preguntas, [abre un aviso en blanco](https://github.com/Bythron/Cristal/issues/new/choose).
+
+Leo y contesto los avisos en GitHub. Mantengo Cristal en mi tiempo libre, así que un arreglo puede tardar unos días.
 
 ## Privacidad
 

@@ -45,10 +45,35 @@ Change colours and turn tools on or off in **Customise**, on the Library home pa
 
 ## Good to know
 
-- Made and used on macOS with an Apple chip. It also runs on Windows, but **only the Library home page has been checked there so far**. Linux has not been tested.
+- Made and used on macOS with an Apple chip. It also runs on Windows, but much less has been checked there. See [what has been tested](#what-has-been-tested).
 - Available in English and Spanish. Other languages see English.
 - Steam updates can break parts of the theme until it is updated.
 - Older versions may not work online, and downloads can be large.
+
+## What has been tested
+
+✅ Seen working in a real Steam. ❔ Not confirmed yet: it may work, but nobody has checked it.
+
+| | macOS (0.19.3) | Windows (0.19.5) | Linux |
+|---|---|---|---|
+| Library home and top bar | ✅ | ✅ | ❔ |
+| Game page | ✅ | ❔ | ❔ |
+| X-ray | ✅ | ❔ | ❔ |
+| Store | ✅ | ❔ | ❔ |
+| Community and profile | ✅ | ❔ | ❔ |
+| Big Picture | ✅ | ❔ | ❔ |
+| Big Picture with a controller | ❔ | ❔ | ❔ |
+| Friends and chat | ❔ | ❔ | ❔ |
+| Downloads and Add a Game | ❔ | ❔ | ❔ |
+| In-game overlay (Shift+Tab) | ❔ | ❔ | ❔ |
+
+Last updated: 27 December 2026. Windows is next, with no fixed date. If you try something marked ❔, [tell me how it went](https://github.com/Bythron/Cristal/issues/new/choose).
+
+## Found a bug?
+
+[Fill in the bug form](https://github.com/Bythron/Cristal/issues/new?template=bug_report.yml), in English or Spanish. A screenshot helps a lot. For ideas and questions, [open a blank issue](https://github.com/Bythron/Cristal/issues/new/choose).
+
+I read and answer reports on GitHub. I maintain Cristal in my free time, so a fix can take a few days.
 
 ## Privacy
 
