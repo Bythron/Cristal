@@ -64,7 +64,8 @@ Change colours and turn tools on or off in **Customise**, on the Library home pa
 |---|---|---|---|
 | Library home and top bar | ✅ | ✅ | ❔ |
 | Game page | ✅ | ❔ | ❔ |
-| Quick look, backgrounds, contrast and Focus | ✅ | ❔ | ❔ |
+| Quick look, contrast and Focus | ✅ | ❔ | ❔ |
+| Window background: by time of day, saved or plain | ❔ | ❔ | ❔ |
 | X-ray | ✅ (0.19.3) | ❔ | ❔ |
 | Store | ✅ | ❔ | ❔ |
 | Community and profile | ✅ | ❔ | ❔ |

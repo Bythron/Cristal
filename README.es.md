@@ -55,7 +55,8 @@ Los colores y las herramientas se cambian en **Personalizar**, en el inicio de l
 |---|---|---|---|
 | Inicio de la Biblioteca y barra de arriba | ✅ | ✅ | ❔ |
 | Página de un juego | ✅ | ❔ | ❔ |
-| Vista rápida, fondos, contraste y Concentración | ✅ | ❔ | ❔ |
+| Vista rápida, contraste y Concentración | ✅ | ❔ | ❔ |
+| Fondo de la ventana: según la hora, guardado o liso | ❔ | ❔ | ❔ |
 | Rayos X | ✅ (0.19.3) | ❔ | ❔ |
 | Tienda | ✅ | ❔ | ❔ |
 | Comunidad y perfil | ✅ | ❔ | ❔ |
