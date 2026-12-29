@@ -75,6 +75,8 @@ Actualizado el 29 de diciembre de 2026. Lo siguiente es Windows, sin fecha fija.
 
 [Rellena el formulario](https://github.com/Bythron/Cristal/issues/new?template=bug_report.yml), en español o en inglés. Una captura ayuda mucho. Para ideas y preguntas, [abre un aviso en blanco](https://github.com/Bythron/Cristal/issues/new/choose).
 
+Para enseñarme el problema puedes usar [Markaloud](https://markaloud.justicegg.com/), una herramienta gratuita que he hecho yo para Mac (macOS 26, chip de Apple), con una versión de prueba para Windows. Dibujas sobre una captura, hablas y numera cada marca con lo que has dicho. Adjunta la imagen y pega las notas en el formulario. Es opcional: una captura normal también vale.
+
 Leo y contesto los avisos en GitHub. Mantengo Cristal en mi tiempo libre, así que un arreglo puede tardar unos días.
 
 ## Privacidad
