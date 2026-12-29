@@ -11,12 +11,16 @@ Screenshots use made-up games and friends.
 ## What you get
 
 **A new look**
-- Light and dark modes that follow your system, seven accent colours, and glass you can turn off.
+- Light and dark modes that follow your system, seven accent colours or the colour of your last game, and glass you can turn off.
 - The same style in the Library, Store, Community, friends list, menus and notifications.
-- A console-style home screen in Big Picture.
+- A console-style home screen in Big Picture, with your colour too.
+- **Window background:** from the game, by time of day, one you saved, or plain.
+- **High contrast and true black** for easier reading and OLED screens.
 
 **Tools in the Library**
 - **Search everything:** press ⌘K or Ctrl+K to find games, collections and settings.
+- **Quick look:** point at a game and press the space bar to see what it is about, your hours and how long it takes.
+- **Focus:** hides news, community and friends, so only your games stay.
 - **What should I play?** Picks a game to suit your mood and your friends.
 - **Hunt achievements:** shows the ones you are closest to getting.
 - **Free games:** paid games that are free to keep today on Steam and Epic.
@@ -32,13 +36,15 @@ Screenshots use made-up games and friends.
 | Game page | X-ray |
 |---|---|
 | ![Game page](images/game.png) | ![X-ray](images/xray.png) |
+| **Quick look** | **Focus, light mode** |
+| ![Quick look](images/quick-look.png) | ![Focus](images/focus.png) |
 | **Free games** | **Big Picture** |
 | ![Free games](images/free-games.png) | ![Big Picture](images/big-picture.png) |
 
 ## Install
 
 1. Install [Millennium](https://steambrew.app/).
-2. Download this repository and put its folder, named `Cristal`, in Millennium's `themes` folder.
+2. Get Cristal from [its Millennium page](https://steambrew.app/theme?id=nLxzysPuejn4ZatjOxsA). Or download this repository and put its folder, named `Cristal`, in Millennium's `themes` folder.
 3. In Steam, open the Millennium settings, choose Cristal and restart Steam.
 
 Change colours and turn tools on or off in **Customise**, on the Library home page.
@@ -54,20 +60,24 @@ Change colours and turn tools on or off in **Customise**, on the Library home pa
 
 ✅ Seen working in a real Steam. ❔ Not confirmed yet: it may work, but nobody has checked it.
 
-| | macOS (0.19.3) | Windows (0.19.5) | Linux |
+| | macOS (0.20.0) | Windows (0.19.5) | Linux |
 |---|---|---|---|
 | Library home and top bar | ✅ | ✅ | ❔ |
 | Game page | ✅ | ❔ | ❔ |
-| X-ray | ✅ | ❔ | ❔ |
+| Quick look, backgrounds, contrast and Focus | ✅ | ❔ | ❔ |
+| X-ray | ✅ (0.19.3) | ❔ | ❔ |
 | Store | ✅ | ❔ | ❔ |
 | Community and profile | ✅ | ❔ | ❔ |
 | Big Picture | ✅ | ❔ | ❔ |
 | Big Picture with a controller | ❔ | ❔ | ❔ |
-| Friends and chat | ❔ | ❔ | ❔ |
-| Downloads and Add a Game | ❔ | ❔ | ❔ |
+| Steam settings | ✅ | ❔ | ❔ |
+| Friends list | ✅ | ❔ | ❔ |
+| Group chats and voice calls | ❔ | ❔ | ❔ |
+| Add a Game, and Downloads with nothing in progress | ✅ | ❔ | ❔ |
+| Downloads with a game downloading | ❔ | ❔ | ❔ |
 | In-game overlay (Shift+Tab) | ❔ | ❔ | ❔ |
 
-Last updated: 27 December 2026. Windows is next, with no fixed date. If you try something marked ❔, [tell me how it went](https://github.com/Bythron/Cristal/issues/new/choose).
+Last updated: 29 December 2026. Windows is next, with no fixed date. If you try something marked ❔, [tell me how it went](https://github.com/Bythron/Cristal/issues/new/choose).
 
 ## Found a bug?
 

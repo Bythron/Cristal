@@ -65,7 +65,7 @@ body:
     attributes:
       label: Cristal version / Versión de Cristal
       description: "Steam > Millennium settings > Themes. / Steam > ajustes de Millennium > Themes."
-      placeholder: "0.19.5"
+      placeholder: "0.20.0"
     validations:
       required: true
   - type: input

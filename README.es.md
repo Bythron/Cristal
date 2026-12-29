@@ -11,12 +11,16 @@ Las capturas usan juegos y amigos inventados.
 ## Qué trae
 
 **Un aspecto nuevo**
-- Modo claro y oscuro según tu sistema, siete colores y un cristal que se puede quitar.
+- Modo claro y oscuro según tu sistema, siete colores o el color de tu último juego, y un cristal que se puede quitar.
 - El mismo estilo en la Biblioteca, la Tienda, la Comunidad, los amigos, los menús y los avisos.
-- Un inicio estilo consola en Big Picture.
+- Un inicio estilo consola en Big Picture, también con tu color.
+- **Fondo de la ventana:** el del juego, según la hora, uno guardado o liso.
+- **Contraste alto y negro puro**, para leer mejor y para pantallas OLED.
 
 **Herramientas en la Biblioteca**
 - **Buscar de todo:** pulsa ⌘K o Ctrl+K para encontrar juegos, colecciones y ajustes.
+- **Vista rápida:** pon el ratón sobre un juego y pulsa la barra espaciadora para ver de qué va, tus horas y cuánto dura.
+- **Concentración:** esconde novedades, comunidad y amigos, y deja solo tus juegos.
 - **¿A qué juego hoy?** Elige según lo que te apetezca y tus amigos.
 - **Cazar logros:** los que tienes más cerca.
 - **Juegos gratis:** juegos de pago que hoy te puedes quedar gratis en Steam y Epic.
@@ -32,7 +36,7 @@ Las capturas usan juegos y amigos inventados.
 ## Instalar
 
 1. Instala [Millennium](https://steambrew.app/).
-2. Descarga este repositorio y pon su carpeta, con el nombre `Cristal`, en la carpeta `themes` de Millennium.
+2. Consigue Cristal en [su página de Millennium](https://steambrew.app/theme?id=nLxzysPuejn4ZatjOxsA). O descarga este repositorio y pon su carpeta, con el nombre `Cristal`, en la carpeta `themes` de Millennium.
 3. En Steam, abre los ajustes de Millennium, elige Cristal y reinicia Steam.
 
 Los colores y las herramientas se cambian en **Personalizar**, en el inicio de la Biblioteca.
@@ -47,20 +51,24 @@ Los colores y las herramientas se cambian en **Personalizar**, en el inicio de l
 
 ✅ Visto funcionando en un Steam de verdad. ❔ Sin confirmar: puede que funcione, pero nadie lo ha comprobado.
 
-| | macOS (0.19.3) | Windows (0.19.5) | Linux |
+| | macOS (0.20.0) | Windows (0.19.5) | Linux |
 |---|---|---|---|
 | Inicio de la Biblioteca y barra de arriba | ✅ | ✅ | ❔ |
 | Página de un juego | ✅ | ❔ | ❔ |
-| Rayos X | ✅ | ❔ | ❔ |
+| Vista rápida, fondos, contraste y Concentración | ✅ | ❔ | ❔ |
+| Rayos X | ✅ (0.19.3) | ❔ | ❔ |
 | Tienda | ✅ | ❔ | ❔ |
 | Comunidad y perfil | ✅ | ❔ | ❔ |
 | Big Picture | ✅ | ❔ | ❔ |
 | Big Picture con mando | ❔ | ❔ | ❔ |
-| Amigos y chat | ❔ | ❔ | ❔ |
-| Descargas y Añadir un juego | ❔ | ❔ | ❔ |
+| Ajustes de Steam | ✅ | ❔ | ❔ |
+| Lista de amigos | ✅ | ❔ | ❔ |
+| Chats de grupo y llamadas | ❔ | ❔ | ❔ |
+| Añadir un juego, y Descargas sin nada en marcha | ✅ | ❔ | ❔ |
+| Descargas con un juego bajando | ❔ | ❔ | ❔ |
 | Menú dentro del juego (Shift+Tab) | ❔ | ❔ | ❔ |
 
-Actualizado el 27 de diciembre de 2026. Lo siguiente es Windows, sin fecha fija. Si pruebas algo marcado con ❔, [cuéntame qué tal](https://github.com/Bythron/Cristal/issues/new/choose).
+Actualizado el 29 de diciembre de 2026. Lo siguiente es Windows, sin fecha fija. Si pruebas algo marcado con ❔, [cuéntame qué tal](https://github.com/Bythron/Cristal/issues/new/choose).
 
 ## ¿Has encontrado un fallo?
 

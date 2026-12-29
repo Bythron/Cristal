@@ -2,7 +2,7 @@
   "name": "Cristal",
   "author": "Bythron",
   "description": "A calm, glassy look for Steam inspired by macOS, with light and dark modes, a new home page, a console-style Big Picture and handy tools.",
-  "version": "0.19.5",
+  "version": "0.20.0",
   "github": {
     "owner": "Bythron",
     "repo_name": "Cristal"
@@ -74,6 +74,7 @@
     {
       "MatchRegexString": "^Steam$",
       "TargetCss": [
+        "css/paleta.css",
         "css/colores-steam.css",
         "css/base.css",
         "css/biblioteca.css",
@@ -87,13 +88,13 @@
         "js/ajustes.js",
         "js/arte.js",
         "js/atras.js",
-        "js/buscador.js",
-        "js/ventana.js"
+        "js/buscador.js"
       ]
     },
     {
       "MatchRegexString": "Menu$",
       "TargetCss": [
+        "css/paleta.css",
         "css/colores-steam.css",
         "css/base.css",
         "css/menus.css"
@@ -103,6 +104,7 @@
     {
       "MatchRegexString": "Supernav$",
       "TargetCss": [
+        "css/paleta.css",
         "css/colores-steam.css",
         "css/base.css",
         "css/menus.css"
@@ -112,6 +114,7 @@
     {
       "MatchRegexString": "^notificationtoasts_",
       "TargetCss": [
+        "css/paleta.css",
         "css/colores-steam.css",
         "css/base.css",
         "css/avisos.css"
@@ -121,6 +124,7 @@
     {
       "MatchRegexString": ".friendsui-container",
       "TargetCss": [
+        "css/paleta.css",
         "css/colores-steam.css",
         "css/base.css",
         "css/amigos.css"
@@ -130,6 +134,7 @@
     {
       "MatchRegexString": "^SP Overlay: ",
       "TargetCss": [
+        "css/paleta.css",
         "css/colores-steam.css",
         "css/base.css",
         "css/menus.css",
@@ -140,9 +145,11 @@
     {
       "MatchRegexString": ".ModalDialogPopup",
       "TargetCss": [
+        "css/paleta.css",
         "css/colores-steam.css",
         "css/base.css",
         "css/anadir.css",
+        "css/parametros.css",
         "css/juego.css"
       ],
       "TargetJs": "js/ajustes.js"
@@ -150,24 +157,31 @@
     {
       "MatchRegexString": ".FullModalOverlay",
       "TargetCss": [
+        "css/paleta.css",
         "css/colores-steam.css",
         "css/base.css",
-        "css/anadir.css"
+        "css/anadir.css",
+        "css/parametros.css"
       ],
       "TargetJs": "js/ajustes.js"
     },
     {
       "MatchRegexString": ".sLdtmSh8EWA-",
       "TargetCss": [
+        "css/paleta.css",
         "css/entrada.css"
       ]
     },
     {
       "MatchRegexString": ".kBIL-0iNhLM-",
       "TargetCss": [
+        "css/paleta.css",
         "css/bigpicture.css"
       ],
-      "TargetJs": "js/bigpicture.js"
+      "TargetJs": [
+        "js/ajustes.js",
+        "js/bigpicture.js"
+      ]
     },
     {
       "MatchRegexString": "^https://store\\.steampowered\\.com(/.*)?",

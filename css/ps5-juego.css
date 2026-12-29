@@ -11,7 +11,7 @@ html body .BasicUI .aqfOaplliDM- .rzNYjeGJ-u8-::after{content:"";position:absolu
 html body .BasicUI .aqfOaplliDM- .C-aKiFBaz1Q-{inset:0}
 html body .BasicUI .aqfOaplliDM- .i9KcRmbfbvg- .nE-LwRJzvNM-{height:100%}
 html body .BasicUI .aqfOaplliDM- .qmSsmzf9b4E-{left:var(--m)!important;top:auto!important;bottom:calc(var(--abajo) + 1vh);width:38vw!important;height:25vh!important}
-html body .BasicUI .aqfOaplliDM- .qmSsmzf9b4E- .MDlRNe2WCnA-{position:absolute;inset:0!important;margin:0!important;width:100%;height:100%;object-fit:contain;object-position:0 100%!important;filter:drop-shadow(0 4px 18px #000a)}
+html body .BasicUI .aqfOaplliDM- .qmSsmzf9b4E- .MDlRNe2WCnA-{position:absolute;inset:0!important;margin:0!important;width:100%;height:100%;object-fit:contain;object-position:0 100%!important;filter:drop-shadow(0 0 1px #fffc) drop-shadow(0 0 12px #ffffff4d) drop-shadow(0 4px 18px #0008)}
 /* lo de abajo sube encima del dibujo; las pestañas quedan justo al final */
 html body .BasicUI .aqfOaplliDM- .tDK2Pg6-zpk-{margin-top:calc(var(--abajo)*-1);position:relative}
 html body .BasicUI .aqfOaplliDM- .FxbXgQP6ze4-{background:transparent!important;display:flex;flex-direction:column;min-height:calc(var(--abajo) + 100vh - 40px)}

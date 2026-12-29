@@ -1,134 +1,205 @@
 /* Comunidad: portada, centros de juego, foros, Workshop y perfil. El mercado, los intercambios y el inicio de sesión no se tocan. */
-html body.responsive_page,html body.flat_page,html body.headerOverride,html body .responsive_page_template_content,html body #responsive_page_template_content{background-color:#1b1b1d}
+html body.responsive_page,html body.flat_page,html body.headerOverride,html body .responsive_page_template_content,html body #responsive_page_template_content{background-color:var(--cr-fondo)}
 html body.headerOverride,html body.responsive_page:not(.profile_page){background-image:none!important}
 html body .apphub_background:not([style*="url"]),html body .apphub_HeaderBottomBG,html body #BG_top_workshop,html body #BG_bottom{background-image:none!important}
 html body #footer{background:#151517!important}
 html body #footer *{border-color:#ffffff1f}
 
 /* Botones */
-html body :is(.btn_darkblue_white_innerfade,.btn_grey_black,.btn_grey_white_innerfade,.btn_blue_white_innerfade,.btn_green_white_innerfade,.btn_profile_action,.btnv6_grey_black,.btn_details,.btn_black,.pagebtn){border:0!important;border-radius:16px!important;background:#ffffff24!important;color:#fff!important;text-shadow:none!important;box-shadow:none!important}
-html body :is(.btn_darkblue_white_innerfade,.btn_grey_black,.btn_grey_white_innerfade,.btn_blue_white_innerfade,.btn_green_white_innerfade,.btn_profile_action,.btnv6_grey_black,.btn_details,.btn_black)>span{border-radius:16px!important;background:none!important;color:#fff!important;text-shadow:none!important}
+html body :is(.btn_darkblue_white_innerfade,.btn_grey_black,.btn_grey_white_innerfade,.btn_blue_white_innerfade,.btn_green_white_innerfade,.btn_profile_action,.btnv6_grey_black,.btn_details,.btn_black,.pagebtn){border:0!important;border-radius:var(--cr-r-redonda)!important;background:#ffffff24!important;color:#fff!important;text-shadow:none!important;box-shadow:none!important}
+html body :is(.btn_darkblue_white_innerfade,.btn_grey_black,.btn_grey_white_innerfade,.btn_blue_white_innerfade,.btn_green_white_innerfade,.btn_profile_action,.btnv6_grey_black,.btn_details,.btn_black)>span{border-radius:var(--cr-r-redonda)!important;background:none!important;color:#fff!important;text-shadow:none!important}
 html body :is(.btn_darkblue_white_innerfade,.btn_grey_black,.btn_grey_white_innerfade,.btn_blue_white_innerfade,.btn_profile_action,.btnv6_grey_black,.btn_details,.btn_black,.pagebtn):not(.disabled,.btn_disabled):hover{background:#ffffff3b!important}
-html body :is(.btn_green_white_innerfade,.rightbox .btn_darkblue_white_innerfade){background:#0a6fe0!important}
-html body :is(.btn_green_white_innerfade,.rightbox .btn_darkblue_white_innerfade):hover{background:#2b86ee!important}
-html body .pagebtn{display:inline-block;min-width:30px;padding:3px 0!important;text-align:center}
-html body .pagebtn.disabled{opacity:.4}
+html body :is(.btn_green_white_innerfade,.rightbox .btn_darkblue_white_innerfade){background:var(--cr-azul)!important}
+html body :is(.btn_green_white_innerfade,.rightbox .btn_darkblue_white_innerfade):hover{background:var(--cr-azul-2)!important}
+html body .pagebtn{display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box;min-width:var(--cr-alto-m);height:var(--cr-alto-s);padding:0!important;text-indent:0!important;line-height:1!important;text-align:center!important}
+html body .pagebtn.disabled{opacity:var(--cr-apagado)}
 
 /* Portada */
 html body .community_home_header :is(.community_home_app_shortcuts,.community_home_search_box),html body :is(.community_home_app_shortcuts,.community_home_search_box){background:none!important}
 html body .community_home_header{background:var(--cr-v)!important;box-shadow:var(--cr-f)}
 html body .community_home_title{font-size:30px!important;font-weight:700!important;letter-spacing:-.02em}
-html body :is(.community_home_search_apps,.community_home_search_players,.discussionSearchTextContainer,.searchApps,.commentthread_entry_quotebox){border:0!important;border-radius:15px!important;background:#ffffff1f!important;overflow:hidden}
+html body :is(.community_home_search_apps,.community_home_search_players,.discussionSearchTextContainer,.searchApps,.commentthread_entry_quotebox){border:0!important;border-radius:var(--cr-r-2)!important;background:#ffffff1f!important;overflow:hidden}
+html body :is(.community_home_search_apps,.community_home_search_players,.discussionSearchTextContainer,.searchApps){border-radius:var(--cr-r-redonda)!important}
 html body :is(.community_home_search_apps,.community_home_search_players,.discussionSearchTextContainer,.searchApps) input[type=text]{border:0!important;background:none!important;color:#fff!important;font-style:normal!important;box-shadow:none!important}
 html body .apphub_sectionFilters{border:0!important}
-html body :is(.apphub_filterselect_option,.filterselect_option,.apphub_sort_option){border-radius:14px}
+html body :is(.apphub_filterselect_option,.filterselect_option,.apphub_sort_option){border-radius:var(--cr-r-3)}
 
 /* Tarjetas: letra legible */
-html body .apphub_Card :is(.apphub_CardContentTitle,.apphub_CardContentAppName a,.apphub_CardContentAuthorName a){color:#f0f0f3!important}
+html body .apphub_Card :is(.apphub_CardContentTitle,.apphub_CardContentAppName a,.apphub_CardContentAuthorName a){color:var(--cr-texto)!important}
 html body .apphub_Card :is(.apphub_CardTextContent,.apphub_CardContentAuthorName,.apphub_CardContentNewsDesc,.apphub_CardContentDiscussionText,.apphub_CardContentType,.apphub_CardContentDiscussionType,.apphub_CardCommentCount,.found_helpful,.date_posted,.hours,.apphub_CardContentNewsDate,.apphub_CardContentGuideDesc,.apphub_CardContentAppName){color:#c9c9cf!important;opacity:1!important}
 html body .apphub_Card :is(.apphub_CardContentAuthorBlock,.apphub_CardContentDiscussionType,.apphub_CardContentDiscussionText){border:0!important;background:none!important}
-html body .apphub_Card .apphub_CardContentDiscussionText{border-radius:12px!important;background:#ffffff0f!important}
+html body .apphub_Card .apphub_CardContentDiscussionText{border-radius:var(--cr-r-2)!important;background:#ffffff0f!important}
 html body .apphub_Card :is(.apphub_CardAnnouncementBG,.gradient){background:none!important}
-html body .apphub_Card .apphub_CardContentGuideTitle{border:0!important;border-radius:12px;background:#ffffff0f!important}
-html body .apphub_Card .apphub_CardContentPreviewImage{border-radius:10px}
+html body .apphub_Card .apphub_CardContentGuideTitle{border:0!important;border-radius:var(--cr-r-2);background:#ffffff0f!important}
+html body .apphub_Card .apphub_CardContentPreviewImage{border-radius:var(--cr-r-2)}
 
 /* Foros */
-html body .forum_paging{padding:6px 12px!important;background:none!important;color:#b4b4bb!important}
-html body .forum_paging a{color:#f0f0f3!important}
-html body .forum_topic{margin:0 0 6px!important;border:0!important;border-radius:14px!important;background:#ffffff12!important}
+html body .forum_paging{padding:6px 12px!important;background:none!important;color:var(--cr-suave)!important}
+html body .forum_paging a{color:var(--cr-texto)!important}
+html body .forum_topic{margin:0 0 6px!important;border:0!important;border-radius:var(--cr-r-3)!important;background:#ffffff12!important}
 html body .forum_topic.unread{background:#ffffff1a!important}
 html body .forum_topic:hover{background:#ffffff2b!important}
 html body .forum_topic .forum_topic_name{color:#dcdce1!important}
 html body .forum_topic.unread .forum_topic_name{color:#fff!important}
-html body .forum_topic :is(.forum_topic_op,.forum_topic_op a,.forum_topic_lastpost,.forum_topic_reply_count){color:#b4b4bb!important}
-html body .forum_topic .sticky_label{color:#ffb340!important}
-html body .rightbox{margin-bottom:14px;padding:6px 0;border:0!important;border-radius:20px;background:var(--cr-v)!important;box-shadow:var(--cr-f)}
+html body .forum_topic :is(.forum_topic_op,.forum_topic_op a,.forum_topic_lastpost,.forum_topic_reply_count){color:var(--cr-suave)!important}
+html body .forum_topic .sticky_label{color:var(--cr-aviso)!important}
+html body .rightbox{margin-bottom:14px;padding:6px 0;border:0!important;border-radius:var(--cr-r-4);background:var(--cr-v)!important;box-shadow:var(--cr-f)}
 html body :is(.rightbox_footer,.rightbox_header){display:none!important}
-html body .rightbox_list_option.selected .rightbox_list_selection_background{inset-inline:8px!important;width:auto!important;height:auto!important;top:2px!important;bottom:2px!important;border-radius:12px;background:#0a6fe0!important}
+html body .rightbox_list_option.selected .rightbox_list_selection_background{inset-inline:8px!important;width:auto!important;height:auto!important;top:2px!important;bottom:2px!important;border-radius:var(--cr-r-2);background:var(--cr-azul)!important}
 html body .rightbox_list_option.selected .rightbox_list_option_content,html body .rightbox_list_option.selected .rightbox_list_option_content *{color:#fff!important}
-html body .rightbox_list_header{color:#b4b4bb!important}
-html body :is(.forum_op,.commentthread_comment){border:0!important;border-radius:20px!important}
+html body .rightbox_list_header{color:var(--cr-suave)!important}
+html body :is(.forum_op,.commentthread_comment){border:0!important;border-radius:var(--cr-r-4)!important}
 html body .forum_op{padding:18px!important;background:var(--cr-v)!important;box-shadow:var(--cr-f)}
-html body .bb_blockquote{border:0!important;border-radius:12px;background:#ffffff12!important}
+html body .bb_blockquote{border:0!important;border-radius:var(--cr-r-2);background:#ffffff12!important}
 html body .commentthread_entry_quotebox textarea{border:0!important;background:none!important;color:#fff!important}
 
 /* Workshop */
-html body .browseApps{border-radius:22px;overflow:hidden;background:var(--cr-v)!important;box-shadow:var(--cr-f)}
+html body .browseApps{border-radius:var(--cr-r-4);overflow:hidden;background:var(--cr-v)!important;box-shadow:var(--cr-f)}
 html body .browseAppsTitleContainer{background:none!important}
 html body :is(.workshopAppsRow,.workshopAppsRow *){border-color:transparent!important}
 html body .workshopAppsRow{background:none!important}
-html body :is(.primary_panel_border,.primary_panel,.panel){border:0!important;border-radius:20px;background:#ffffff12!important;box-shadow:none!important}
-html body .announcement.detailBox{padding:18px!important;margin-bottom:16px;border-radius:20px;background:var(--cr-v)!important;box-shadow:var(--cr-f)}
-html body .workshopItemPreviewHolder,html body .workshopItemPreviewImage{border-radius:12px!important}
+html body :is(.primary_panel_border,.primary_panel,.panel){border:0!important;border-radius:var(--cr-r-4);background:#ffffff12!important;box-shadow:none!important}
+html body .announcement.detailBox{padding:18px!important;margin-bottom:16px;border-radius:var(--cr-r-4);background:var(--cr-v)!important;box-shadow:var(--cr-f)}
+html body .workshopItemPreviewHolder,html body .workshopItemPreviewImage{border-radius:var(--cr-r-2)!important}
 
 /* Perfil */
 html body .profile_header_bg_texture{background:#1b1b1de0!important}
 html body .profile_content.has_profile_background,html body .profile_content{background:#1b1b1de0!important}
-html body .profile_header_bg_texture{border-radius:26px 26px 0 0}
-html body .profile_content{border-radius:0 0 26px 26px;padding-bottom:20px!important}
+html body .profile_header_bg_texture{border-radius:var(--cr-r-4) var(--cr-r-4) 0 0}
+html body .profile_content{border-radius:0 0 var(--cr-r-4) var(--cr-r-4);padding-bottom:20px!important}
 html body .profile_header_bg .profile_header_content{padding-top:4px}
 html body :is(.profile_summary,.profile_rightcol .count_link_label,.profile_rightcol a){color:#e6e6ea}
-html body .profile_count_link_total,html body .profile_rightcol .profile_count_link_total{color:#b4b4bb!important}
-html body .profile_customization :is(.game_info_stats,.game_info_badge_border,.showcase_stat,.showcase_gamecollector_stats,.game_info_achievement_summary){border:0!important;border-radius:14px!important;background:#ffffff0f!important}
+html body .profile_count_link_total,html body .profile_rightcol .profile_count_link_total{color:var(--cr-suave)!important}
+html body .profile_customization :is(.game_info_stats,.game_info_badge_border,.showcase_stat,.showcase_gamecollector_stats,.game_info_achievement_summary){border:0!important;border-radius:var(--cr-r-3)!important;background:#ffffff0f!important}
 html body .profile_customization :is(.game_info_stats *){border-color:#ffffff1a!important}
 html body .profile_comment_area .commentthread_footer{border:0!important}
-html body .friendBlock,html body .friend_block_v2{border-radius:12px}
-html body .persona_level_btn{border-radius:12px}
+html body .friendBlock,html body .friend_block_v2{border-radius:var(--cr-r-2)}
+html body .persona_level_btn{border-radius:var(--cr-r-2)}
 
 /* Remates */
 html body #BG_top_workshop{height:0!important;min-height:0!important}
 html body .homeTabSpacer{padding-top:10px!important}
-html body .sectionTabs{display:flex;flex-wrap:wrap;gap:4px;width:fit-content;height:auto!important;margin-bottom:16px;padding:4px;border:0!important;border-radius:21px;background:#ffffff14!important}
-html body .sectionTab{float:none!important;display:block;margin:0!important;padding:8px 14px!important;border:0!important;border-radius:17px!important;line-height:18px;background:none!important;color:#dcdce1!important}
+html body .sectionTabs{display:flex;flex-wrap:wrap;gap:4px;width:fit-content;height:auto!important;margin-bottom:16px;padding:4px;border:0!important;border-radius:var(--cr-r-4);background:#ffffff14!important}
+html body .sectionTab{float:none!important;display:block;margin:0!important;padding:8px 14px!important;border:0!important;border-radius:var(--cr-r-redonda)!important;line-height:18px;background:none!important;color:#dcdce1!important}
 html body .sectionTab span{padding:0!important;background:none!important;color:inherit!important}
 html body .sectionTab:hover{background:#ffffff1f!important}
-html body .sectionTab.active{background:#0a6fe0!important;color:#fff!important}
-html body .browseOption .rightbox_list_selection_background{inset-inline:4px!important;width:auto!important;border-radius:12px;background:#0a6fe0!important}
+html body .sectionTab.active{background:var(--cr-azul)!important;color:#fff!important}
+html body .browseOption .rightbox_list_selection_background{inset-inline:4px!important;width:auto!important;border-radius:var(--cr-r-2);background:var(--cr-azul)!important}
 html body .browseOption.selected a{color:#fff!important}
-html body .workshopAppsRow .app{border-radius:14px;overflow:hidden;background:#ffffff12!important}
+html body .workshopAppsRow .app{border-radius:var(--cr-r-3);overflow:hidden;background:#ffffff12!important}
 html body .workshopAppsRow .app:hover{background:#ffffff2b!important}
 html body .workshopAppsRow .appCover{background:linear-gradient(transparent 45%,#1b1b1de6 60%)!important}
 html body .rightbox_list_option.selected .rightbox_list_selection_background{inset-inline:-6px!important}
-html body .discussionSearchTextContainer{display:flex;align-items:center;box-sizing:border-box;width:100%!important;height:34px!important;margin-bottom:14px;padding:0 12px!important}
-html body .discussionSearchTextContainer .discussionSearchText{flex:1;min-width:0;height:34px!important;padding:0!important;margin:0!important}
+html body .discussionSearchTextContainer{display:flex;align-items:center;box-sizing:border-box;width:100%!important;height:var(--cr-alto)!important;margin-bottom:14px;padding:0 12px!important}
+html body .discussionSearchTextContainer .discussionSearchText{flex:1;min-width:0;height:var(--cr-alto)!important;padding:0!important;margin:0!important}
 html body .discussionSearchTextContainer .discussionSearchTextSubmitImg{position:static!important;flex:none;margin:0!important;filter:grayscale(1) brightness(1.5)}
-html body input::placeholder{color:#b4b4bb!important;opacity:1}
-html body .forum_topic_pinned_notice,html body .forum_newtopic_box{border:0!important;border-radius:14px!important;background:#ffffff14!important;color:#f0f0f3!important}
+html body input::placeholder{color:var(--cr-suave)!important;opacity:1}
+html body .forum_topic_pinned_notice,html body .forum_newtopic_box{border:0!important;border-radius:var(--cr-r-3)!important;background:#ffffff14!important;color:var(--cr-texto)!important}
 html body .apphub_AllContentText{border-color:#ffffff1f!important}
 html body .profile_customization .showcase_stat{background:none!important}
-html body .topicstats_label,html body .breadcrumbs,html body .rightbox .topicstats{color:#b4b4bb!important}
+html body .topicstats_label,html body .breadcrumbs,html body .rightbox .topicstats{color:var(--cr-suave)!important}
 html body .discussionSearchTextContainer .discussionSearchText{position:static!important;order:0}
 html body .discussionSearchTextContainer .discussionSearchTextSubmitImg{order:1}
 html body .workshopAppsRow .app :is(.appCover,.appCoverHover){top:0!important}
 html body .workshopAppsRow .app .appCoverHover{background:none!important}
-html body .btn_grey_grey_outer_bevel{border:0!important;border-radius:16px!important;background:#ffffff12!important;box-shadow:none!important}
-html body .btn_grey_grey_outer_bevel>span{border-radius:16px!important;background:none!important;color:#dcdce1!important}
+html body .btn_grey_grey_outer_bevel{border:0!important;border-radius:var(--cr-r-redonda)!important;background:#ffffff12!important;box-shadow:none!important}
+html body .btn_grey_grey_outer_bevel>span{border-radius:var(--cr-r-redonda)!important;background:none!important;color:#dcdce1!important}
 html body .btn_grey_grey_outer_bevel:hover{background:#ffffff2b!important}
-html body .community_home_sort_buttons .btn_darkblue_white_innerfade{background:#0a6fe0!important}
+html body .community_home_sort_buttons .btn_darkblue_white_innerfade{background:var(--cr-azul)!important}
 html body .friends_header_bg,html body .profile_small_header_bg{background-image:none!important}
-html body .profile_friends.title_bar{border-radius:16px!important;background:#ffffff14!important}
-html body .early_access_review{border-radius:8px;background:#ffffff24!important}
-html body :is(.commentthread_comment_timestamp,.announcement .byline,.workshop_apps_paging_pagelink.active,.discount_original_price){color:#b4b4bb!important}
-html body #mainContents .subtitle,html body #mainContents .subtitle a{color:#b4b4bb!important}
+html body .profile_friends.title_bar{border-radius:var(--cr-r-3)!important;background:#ffffff14!important}
+html body .early_access_review{border-radius:var(--cr-r-1);background:#ffffff24!important}
+html body :is(.commentthread_comment_timestamp,.announcement .byline,.workshop_apps_paging_pagelink.active,.discount_original_price){color:var(--cr-suave)!important}
+html body #mainContents .subtitle,html body #mainContents .subtitle a{color:var(--cr-suave)!important}
 html body .apphub_Card :is(.apphub_CardContentMoreLink a,.apphub_CardRating){color:#c9c9cf!important}
 
 /* Guías y ficha de cada artículo del Workshop */
 html body .community_home_search_ctn{border-radius:0!important;overflow:visible!important}
-html body .searchTextContainer{display:flex;align-items:center;box-sizing:border-box;width:100%!important;height:34px!important;margin-bottom:8px;padding:0 12px!important;border-radius:15px;background:#ffffff1f!important}
+html body .searchTextContainer{display:flex;align-items:center;box-sizing:border-box;width:100%!important;height:var(--cr-alto)!important;margin-bottom:8px;padding:0 12px!important;border-radius:var(--cr-r-redonda);background:#ffffff1f!important}
 html body .searchTextContainer input[type=text]{position:static!important;order:0;flex:1;min-width:0;margin:0!important;padding:0!important;border:0!important;background:none!important;color:#fff!important}
 html body .searchTextContainer img{position:static!important;order:1;margin:0!important;filter:grayscale(1) brightness(1.5)}
-html body .detailBox:not(.announcement){border:0!important;border-radius:20px;background:#ffffff0d!important}
-html body .workshopItemCollection{margin-bottom:8px!important;border:0!important;border-radius:16px!important;background:#ffffff14!important}
+html body .detailBox:not(.announcement){border:0!important;border-radius:var(--cr-r-4);background:#ffffff0d!important}
+html body .workshopItemCollection{margin-bottom:8px!important;border:0!important;border-radius:var(--cr-r-3)!important;background:#ffffff14!important}
 html body .workshopItemCollection:hover{background:#ffffff26!important}
 html body .workshopItemCollection :is(.workshopItemShortDesc,.workshopItemAuthorName){color:#c9c9cf!important}
-html body .guide_categories.detailBox a{border-radius:12px}
-html body .parentCollection{border-radius:12px;background:#ffffff14!important}
-html body .commentthread_header{border:0!important;border-radius:16px;background:#ffffff0f!important}
+html body .guide_categories.detailBox a{border-radius:var(--cr-r-2)}
+html body .parentCollection{border-radius:var(--cr-r-2);background:#ffffff14!important}
+html body .commentthread_header{border:0!important;border-radius:var(--cr-r-3);background:#ffffff0f!important}
 html body .apphub_HeaderTop.workshop,html body .apphub_WorkshopPiston{background-image:none!important}
-html body .filterselect{border:0!important;border-radius:13px!important;background:#ffffff1f!important}
+html body .filterselect{border:0!important;border-radius:var(--cr-r-2)!important;background:#ffffff1f!important}
 html body .filterselect :is(.filterselect_activeday,.arrow){color:#fff!important}
-html body .workshopItemPreviewArea,html body .highlight_ctn,html body .workshopItemDetailsHeader+.workshop_item_header{border-radius:20px;background:#ffffff0f!important}
-html body .workshop_item_header{border-radius:20px;background:var(--cr-v)!important;box-shadow:var(--cr-f)}
-html body .general_btn{border:0!important;border-radius:15px!important}
-html body .game_area_purchase_game .btn_green_white_innerfade{border-radius:16px!important}
-html body :is(.workshopItemDescriptionTitle,.parentCollectionsTitle,.panel>.title,.forum_audit,.forum_audit *,.apphub_friend_block .apphub_CardContentMoreLink){color:#b4b4bb!important}
+html body .workshopItemPreviewArea,html body .highlight_ctn,html body .workshopItemDetailsHeader+.workshop_item_header{border-radius:var(--cr-r-4);background:#ffffff0f!important}
+html body .workshop_item_header{border-radius:var(--cr-r-4);background:var(--cr-v)!important;box-shadow:var(--cr-f)}
+html body .general_btn{border:0!important;border-radius:var(--cr-r-redonda)!important}
+html body .game_area_purchase_game .btn_green_white_innerfade{border-radius:var(--cr-r-redonda)!important}
+html body :is(.workshopItemDescriptionTitle,.parentCollectionsTitle,.panel>.title,.forum_audit,.forum_audit *,.apphub_friend_block .apphub_CardContentMoreLink){color:var(--cr-suave)!important}
+
+/* Votar, premiar, guardar y compartir: todos iguales */
+html body .workshopItemControls{align-items:center;gap:8px;padding-block:10px!important}
+html body .workshopItemControls :is(.workshopItemControlCtn){align-items:center;gap:8px}
+html body .workshopItemControls .workshopItemRatings:not(:has(.review_award)){display:none}
+html body .workshopItemControls .general_btn{display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box;height:var(--cr-alto-m)!important;margin:0!important;padding:0 14px;background-color:#ffffff1f!important;color:var(--cr-texto)!important;font-size:13px;font-weight:500}
+html body .workshopItemControls .general_btn:hover{background-color:#ffffff3b!important;color:#fff!important}
+html body .workshopItemControls .general_btn:is(.voteUp,.voteDown,.report){width:40px;padding:0!important;background-position-x:12px!important}
+html body .workshopItemControls .general_btn.favorite{padding-inline:34px 14px!important;background-position-x:12px!important}
+html body .workshopItemControls .general_btn.toggled{background-color:#0a6fe04d!important;box-shadow:inset 0 0 0 1px var(--cr-azul)!important;color:#fff!important}
+html body .workshopItemControls .reward_btn_icon{margin-inline-end:6px;vertical-align:middle}
+html body .workshopItemControls .vertical_divider{display:none}
+
+/* Guías: cabecera, texto y categorías */
+html body .guideTop{border-radius:var(--cr-r-4);overflow:clip;background:#ffffff0d!important}
+html body .guideTop .workshopItemControls{max-width:none;padding-inline:16px!important;background:#ffffff0a!important;box-shadow:none!important}
+html body .guideTop .workshopItemControlsCtn.fixed_in_scroll .workshopItemControls{max-width:950px;box-sizing:border-box;border-radius:0 0 var(--cr-r-4) var(--cr-r-4);background:#2a2a2d!important}
+html body .guideTopContent .guideAuthors{padding-inline-start:84px}
+html body .guideTopContent .dotHR{border-bottom:1px solid var(--cr-linea)}
+html body .guide .subSection{margin-bottom:10px;padding:8px 18px 16px!important}
+html body .guide .subSectionTitle{color:var(--cr-texto)!important;font-weight:600}
+html body .guide .subSectionDesc{color:var(--cr-texto)!important;line-height:1.5}
+html body :is(#ig_bottom,#rightContents,.sidebar) .rightSectionDivider{inset-inline-start:0!important;box-sizing:border-box;width:100%!important;border:0!important;background:var(--cr-linea)!important}
+html body #ig_bottom .subtitle_ctn{align-items:center;justify-content:space-between;margin-top:8px;border-radius:var(--cr-r-4);background:#ffffff0d!important}
+html body .apphub_ContentGuides>.detailBox{box-sizing:border-box;padding-inline:14px!important}
+html body .guides_home_section_title{padding-block:4px 10px;color:var(--cr-texto)!important;font-weight:600}
+html body .guides_home_view_all_link a{text-transform:none!important;font-size:13px!important;color:var(--cr-enlace)!important}
+html body .category_blocks_ctn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+html body .guide_categories.collapsed{height:auto!important;box-sizing:border-box;max-height:179px;padding-bottom:0!important;border-bottom:14px solid transparent!important;background-clip:border-box!important}
+html body .guide_home_category_selection{box-sizing:border-box;width:auto!important;margin:0!important;overflow:hidden;border:0!important;background:#ffffff14!important}
+html body .guide_home_category_selection:hover{background:#ffffff2b!important}
+html body .guide_home_category_selection .guide_category_icon{filter:grayscale(1) brightness(1.35)}
+html body .guide_home_category_name{overflow:hidden;padding:9px 8px 0 0!important;font-size:13px!important;line-height:17px;text-overflow:ellipsis;white-space:nowrap}
+html body .guide_home_category_count{overflow:hidden;color:var(--cr-suave)!important;font-size:12px;line-height:17px;text-overflow:ellipsis;white-space:nowrap}
+html body :is(.guide_category_tags_title,.rightSectionTopTitle,.workshopItemDescriptionTitle){text-transform:none!important;font-size:13px!important;font-weight:600;color:var(--cr-suave)!important}
+html body .searchTextContainer+.guide_category_tags{margin-top:16px!important}
+html body .guideInfo{box-sizing:border-box;width:100%!important;max-width:none!important;height:auto!important;margin:8px 0 0!important;border-radius:var(--cr-r-2);background:#ffffff14!important}
+html body .guideInfo:hover{background:#ffffff2b!important}
+html body .guideInfoTitle{padding:12px!important;font-size:14px!important}
+html body .workshopItemCollection .workshopItemTitle{border-bottom:0!important}
+html body :is(.workshopItemAuthorLine,.guides_home_section_desc){color:var(--cr-suave)!important}
+
+/* Ficha del Workshop: el texto no toca el borde */
+html body .detailBox:has(>.workshopItemDescriptionTitle){padding-inline:18px!important}
+html body .workshopItemDescription{color:var(--cr-texto)!important;line-height:1.5}
+html body #profileBlock .game_area_purchase_game{align-items:center;border:0!important}
+html body #profileBlock .game_area_purchase_game h1{flex:1;width:auto;min-width:0;overflow-wrap:anywhere}
+html body #SubscribeItemBtn{display:block}
+
+/* Barra de filtros de reseñas, capturas y vídeos */
+html body .apphub_SectionFilter{margin-block:8px!important;border-radius:var(--cr-r-4);background:#ffffff0d!important}
+html body .apphub_SectionFilterLabel{color:var(--cr-suave)!important;font-size:13px!important;text-transform:none!important}
+html body .filterselect,html body .filterselect *{color:var(--cr-texto)!important;text-transform:none!important}
+html body #footer.compact{background:none!important}
+
+/* Vitrina de logros: caben siete por fila */
+html body .showcase_achievement:not(:nth-child(7n-6)){margin-inline-start:4%!important}
+
+/* Textos que salían demasiado apagados */
+html body :is(.apphub_StoreAppText,.commentthread_header,.commentthread_header *,.guideAuthors,.friendSmallText,.friendBlock.offline .friendBlockContent,.ratingSection,.workshopTagsTitle,.workshopTags){color:var(--cr-suave)!important}
+html body .apphub_StorePrice,html body .apphub_StorePrice .discount_prices{border:0!important}
+html body .detailBox:has(>.commentthread_area),html body .detailBox:has(>[id^=commentthread]){padding-inline:12px!important}
+html body .apphub_HubDivider{height:1px!important;margin-block:6px 10px!important;background:var(--cr-linea)!important}
+html body .hr:is(.padded,.smallpadded){height:1px!important;border:0!important;background:var(--cr-linea)!important}
+html body .rightbox .rule{height:1px!important;border:0!important;background:var(--cr-linea)!important}
+html body :is(.rightbox,.rightbox .content,.rightbox_content_header){color:var(--cr-suave)!important}
+html body .commentthread_entry{border-radius:var(--cr-r-3);background:none!important}
+html body .rightbox .content :is(div,span,p):not(.btn_medium *,.rightbox_list_option *){color:var(--cr-suave)}
+html body .rightbox [class*=ubscri]:not(a,a *){color:var(--cr-suave)!important}
+html body textarea::placeholder{color:var(--cr-suave)!important;opacity:1}

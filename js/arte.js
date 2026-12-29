@@ -8,7 +8,9 @@ const ES = {
   seguir: 'Sigue donde lo dejaste', jugar: 'Jugar', instalar: 'Instalar', ver: 'Ver ficha', horas: 'horas jugadas', nunca: 'Sin estrenar',
   todo: 'Todo', novedades: 'Novedades', comunidad: 'Comunidad', amigos: 'Amigos', logros: 'Logros', extras: 'DLC y Workshop', mio: 'Capturas y notas',
   ahora: 'Abierto ahora', estrenar: 'Comprados sin estrenar', sorpresa: '¿A qué juego hoy?', cazar: 'Cazar logros', gratis: 'Juegos gratis', cambios: 'Cambios', familia: 'Familia', rayos: 'Rayos X', ligero: 'Steam ligero', ligeroSi: 'Quitar transparencias, fondos y animaciones', ligeroTxt: 'Para cuando Steam vaya lento o quieras gastar menos batería. También deja de mirar qué amigos juegan.', radar: 'Amigos', radarSi: 'Mostrar en el inicio qué amigos están jugando', ajustes: 'Personalizar', listo: 'Listo',
-  modo: 'Apariencia', auto: 'Automática', claro: 'Clara', oscuro: 'Oscura', color: 'Color',
+  modo: 'Apariencia', auto: 'Automática', claro: 'Clara', oscuro: 'Oscura', color: 'Color', juego: 'Del juego', dia: 'Según la hora', guardado: 'Guardado', liso: 'Liso', normal: 'Normal', alto: 'Alto', negro: 'Negro puro',
+  fondo: 'Fondo de la ventana', fondoTxt: '«Según la hora» cambia al amanecer, de día, al atardecer y de noche.', fondoGuarda: (n) => `Guardar el de ${n}`, fondoTiene: (n) => `Guardado: ${n}`, fondoNada: 'Aún no has guardado ninguno.', colorTxt: '«Del juego» usa el color que más se ve en el último juego que abras.', contraste: 'Contraste', contrasteTxt: '«Alto» marca más los bordes y los textos. «Negro puro» deja el fondo negro en modo oscuro.',
+  calma: 'Concentración', calmaSi: 'Esconder novedades, comunidad y amigos', calmaTxt: 'Quedan solo tus juegos. También se activa desde el buscador: pulsa ⌘K o Ctrl+K y escribe «concentración».', calmaFin: 'Salir de concentración', vistaTxt: 'Vista rápida: pon el ratón sobre un juego y pulsa la barra espaciadora.',
   azul: 'Azul', morado: 'Morado', rosa: 'Rosa', rojo: 'Rojo', naranja: 'Naranja', verde: 'Verde', grafito: 'Grafito',
   noti: 'Novedades', deJuegos: 'Mostrar noticias de', todos: 'Todos los juegos', instalados: 'Juegos instalados', col: 'Colección:',
   quita: 'Ocultar', g_parches: 'Parches y versiones', g_torneos: 'Campeonatos y torneos', g_ofertas: 'Ofertas y rebajas',
@@ -26,7 +28,9 @@ const EN = {
   seguir: 'Pick up where you left off', jugar: 'Play', instalar: 'Install', ver: 'View game', horas: 'hours played', nunca: 'Not played yet',
   todo: 'Everything', novedades: 'News', comunidad: 'Community', amigos: 'Friends', logros: 'Achievements', extras: 'DLC and Workshop', mio: 'Captures and notes',
   ahora: 'Open now', estrenar: 'Bought, not played', sorpresa: 'What should I play?', cazar: 'Hunt achievements', gratis: 'Free games', cambios: 'Changes', familia: 'Family', rayos: 'X-ray', ligero: 'Light Steam', ligeroSi: 'Turn off transparency, backgrounds and animations', ligeroTxt: 'For when Steam feels slow or you want to save battery. It also stops checking which friends are playing.', radar: 'Friends', radarSi: 'Show friends who are playing on the home page', ajustes: 'Customise', listo: 'Done',
-  modo: 'Appearance', auto: 'Automatic', claro: 'Light', oscuro: 'Dark', color: 'Colour',
+  modo: 'Appearance', auto: 'Automatic', claro: 'Light', oscuro: 'Dark', color: 'Colour', juego: 'From the game', dia: 'By time of day', guardado: 'Saved', liso: 'Plain', normal: 'Normal', alto: 'High', negro: 'True black',
+  fondo: 'Window background', fondoTxt: '“By time of day” changes at dawn, day, sunset and night.', fondoGuarda: (n) => `Save the one from ${n}`, fondoTiene: (n) => `Saved: ${n}`, fondoNada: 'You have not saved one yet.', colorTxt: '“From the game” uses the main colour of the last game you open.', contraste: 'Contrast', contrasteTxt: '“High” makes borders and text stand out. “True black” makes the dark background black.',
+  calma: 'Focus', calmaSi: 'Hide news, community and friends', calmaTxt: 'Only your games stay. You can also turn it on from search: press ⌘K or Ctrl+K and type “focus”.', calmaFin: 'Leave focus', vistaTxt: 'Quick look: point at a game and press the space bar.',
   azul: 'Blue', morado: 'Purple', rosa: 'Pink', rojo: 'Red', naranja: 'Orange', verde: 'Green', grafito: 'Graphite',
   noti: "What's new", deJuegos: 'Show news from', todos: 'All games', instalados: 'Installed games', col: 'Collection:',
   quita: 'Hide', g_parches: 'Patches and versions', g_torneos: 'Championships and tournaments', g_ofertas: 'Sales and offers',
@@ -48,7 +52,7 @@ const ir = (url) => S.SteamClient?.URL?.ExecuteSteamURL(url);
 const fibra = (n) => { const k = Object.keys(n).find((x) => x.startsWith('__reactFiber$')); return k ? n[k] : null; };
 
 /* ---------- Ajustes ---------- */
-const BASE = { modo: 'auto', color: 'azul', juegos: 'todos', grupos: [], ocultar: '', siempre: '', compras: true, duracion: true, radar: true, ligero: false };
+const BASE = { modo: 'auto', color: 'azul', juegos: 'todos', grupos: [], ocultar: '', siempre: '', compras: true, duracion: true, radar: true, ligero: false, fondo: 'juego', contraste: 'normal', calma: false };
 const leer = (k, def) => { try { return JSON.parse(localStorage.getItem(k)) ?? def; } catch { return def; } };
 const guardar = (k, v) => localStorage.setItem(k, JSON.stringify(v));
 let A = { ...BASE, ...leer('cristal', {}) };
@@ -56,12 +60,12 @@ function cambiar(k, v) { A = { ...A, [k]: v }; guardar('cristal', A); dispatchEv
 
 /* ---------- Arte de fondo ---------- */
 const FICHA = 'img.oAbYPcN6xMk-:not(.ArI6ZTmOyrU-):not(.EqH7klwhYE0-)';
-let arte = '';
+let arte = ''; let amb = null;
 function ponerArte(u) {
   u = abs(u);
   if (!u || u === arte) return;
   arte = u;
-  raiz.style.setProperty('--cr-arte', `url(${JSON.stringify(u)})`);
+  if (amb) amb.pon(u); else if (A.fondo === 'juego') raiz.style.setProperty('--cr-arte', `url(${JSON.stringify(u)})`);
 }
 
 /* ---------- Ancho de la lista lateral, para colocar las flechas ---------- */
@@ -114,7 +118,8 @@ function inicio() {
   txt.append(el('p', '', T.seguir), titulo, el('p', '', detalle(a)), fila);
   const sig = el('div', 'cr-sig');
   for (const r of resto) {
-    const b = boton('', null, () => ir(`steam://nav/games/details/${r.appid}`));
+    const b = boton('', null, () => ir(`steam://nav/games/details/${r.appid}`)); b.dataset.crApp = r.appid;
+    b.title = r.display_name;
     const im = el('img'); im.alt = ''; im.src = apaisada(r);
     const s = el('span'); s.append(el('b', '', r.display_name), el('small', '', detalle(r)));
     b.append(im, s); sig.append(b);
@@ -122,18 +127,18 @@ function inicio() {
   caja.append(fondo, txt, sig);
   const barra = el('nav', 'cr-cols');
   for (const c of cols) {
-    const b = boton('', c.displayName, () => ir(`steam://open/library/collection/${c.id}`));
-    b.append(el('i', '', c.allApps.length)); barra.append(b);
+    const b = boton('', null, () => ir(`steam://open/library/collection/${c.id}`)); b.title = c.displayName;
+    b.append(el('span', '', c.displayName), el('i', '', c.allApps.length)); barra.append(b);
   }
   const estante = el('section', 'cr-estante');
   const cab = el('header'); const h = el('h2', '', T.estrenar); h.append(el('i', '', nuevos.length));
   const acciones = el('div', 'cr-fila');
-  acciones.append(boton('cr-suelto', T.sorpresa, () => (extra ? extra.abrir() : sorpresa())), boton('cr-suelto', T.cazar, () => dispatchEvent(new Event('cristal-logros'))), boton('cr-suelto cr-gratis-b', T.gratis, () => dispatchEvent(new Event('cristal-gratis'))), boton('cr-suelto cr-cambios-b', T.cambios, () => dispatchEvent(new Event('cristal-cambios'))), boton('cr-suelto', T.familia, () => dispatchEvent(new Event('cristal-familia'))), boton('cr-suelto', T.ajustes, panel));
+  acciones.append(boton('cr-suelto', T.sorpresa, () => (extra ? extra.abrir() : sorpresa())), boton('cr-suelto', T.cazar, () => dispatchEvent(new Event('cristal-logros'))), boton('cr-suelto cr-gratis-b', T.gratis, () => dispatchEvent(new Event('cristal-gratis'))), boton('cr-suelto cr-cambios-b', T.cambios, () => dispatchEvent(new Event('cristal-cambios'))), boton('cr-suelto', T.familia, () => dispatchEvent(new Event('cristal-familia'))), boton('cr-suelto cr-calma-b', T.calmaFin, () => cambiar('calma', false)), boton('cr-suelto', T.ajustes, panel));
   cab.append(nuevos.length ? h : el('span'), acciones); estante.append(cab);
   if (nuevos.length) {
     const tira = el('div', 'cr-tira');
     for (const n of nuevos.slice(0, 16)) {
-      const b = boton('', null, () => ir(`steam://nav/games/details/${n.appid}`)); b.title = n.display_name;
+      const b = boton('', null, () => ir(`steam://nav/games/details/${n.appid}`)); b.title = n.display_name; b.dataset.crApp = n.appid;
       const im = el('img'); im.alt = n.display_name; im.loading = 'lazy'; im.src = portada(n); b.append(im); tira.append(b);
     }
     estante.append(tira);
@@ -180,7 +185,7 @@ function ficha() {
     if (n.childElementCount) for (const [g, l] of Object.entries(GRUPOS)) if (l.includes(s)) hay.add(g);
   }
   if (!hay.size) return;
-  const lista = ['todo', ...Object.keys(GRUPOS).filter((g) => hay.has(g))];
+  const lista = ['todo', ...Object.keys(GRUPOS).filter((g) => hay.has(g) && !(A.calma && ['novedades', 'comunidad', 'amigos'].includes(g)))];
   const activa = lista.includes(pestana) ? pestana : 'todo';
   let barra = cuerpo.querySelector(':scope>.cr-tabs');
   if (barra?.dataset.lista !== lista.join()) {
@@ -408,11 +413,20 @@ function panel() {
   sel.value = A.juegos; if (sel.selectedIndex < 0) sel.value = 'todos';
   sel.addEventListener('change', () => cambiar('juegos', sel.value));
   const deJuegos = el('label', '', T.deJuegos); deJuegos.append(sel);
+  const guardaFondo = () => {
+    const c = el('div', 'cr-pieza'); const n = el('small'); const di = () => { const g = amb?.guardado(); n.textContent = g ? T.fondoTiene(g.nombre) : T.fondoNada; }; di(); c.append(n);
+    const j = juegoAbierto() ?? recientes()[0];
+    if (j && amb?.arte()) c.append(boton('cr-suelto', T.fondoGuarda(j.display_name), () => { amb.guarda(amb.arte(), j.display_name, j.appid); di(); }));
+    return c;
+  };
   const pie = el('div', 'cr-fila'); pie.style.marginTop = '24px'; pie.append(boton('cr-boton cr-principal', T.listo, () => d.close()));
   d.append(el('h2', '', 'Cristal'),
     el('h3', '', T.modo), grupo('cr-tabs', 'modo', ['auto', 'claro', 'oscuro']),
-    el('h3', '', T.color), grupo('cr-colores', 'color', ['azul', 'morado', 'rosa', 'rojo', 'naranja', 'verde', 'grafito'],
-      { azul: '#0a6fe0', morado: '#7d3bb0', rosa: '#c42e63', rojo: '#c92f2a', naranja: '#ad5400', verde: '#247a3a', grafito: '#5f5f66' }),
+    el('h3', '', T.color), grupo('cr-colores', 'color', ['azul', 'morado', 'rosa', 'rojo', 'naranja', 'verde', 'grafito', 'juego'],
+      { juego: 'conic-gradient(#c92f2a,#ad5400,#247a3a,#0a6fe0,#7d3bb0,#c42e63,#c92f2a)', azul: '#0a6fe0', morado: '#7d3bb0', rosa: '#c42e63', rojo: '#c92f2a', naranja: '#ad5400', verde: '#247a3a', grafito: '#5f5f66' }), el('p', '', T.colorTxt),
+    el('h3', '', T.fondo), grupo('cr-tabs', 'fondo', ['juego', 'dia', 'guardado', 'liso']), el('p', '', T.fondoTxt), guardaFondo(),
+    el('h3', '', T.contraste), grupo('cr-tabs', 'contraste', ['normal', 'alto', 'negro']), el('p', '', T.contrasteTxt),
+    el('h3', '', T.calma), casilla(T.calmaSi, A.calma, (v) => cambiar('calma', v)), el('p', '', T.calmaTxt), el('p', '', T.vistaTxt),
     el('h3', '', T.noti), deJuegos,
     ...Object.keys(GRUPO).map((g) => casilla(`${T.quita}: ${T[`g_${g}`]}`, A.grupos.includes(g), (v) => cambiar('grupos', v ? [...A.grupos, g] : A.grupos.filter((x) => x !== g)))),
     campo(T.palabras, 'ocultar'), campo(T.siempre, 'siempre'),
@@ -436,6 +450,10 @@ async function historia(appid) {
 }
 import('./hoy.js').then((m) => { extra = m.default({ S, el, boton, ir, abs, portada, apaisada, jugado, idioma, ajustes: () => (A.ligero ? { ...A, radar: false } : A), duracion: historia }); repasar(); setInterval(() => { if (!document.hidden) extra.radar(); }, 15000); })
   .catch((e) => console.warn('[Cristal] hoy', String(e?.stack ?? e)));
+import('./ambiente.js').then((m) => { amb = m.default({ S, ajustes: () => A, leer, guardar, abs }); if (arte) amb.pon(arte); }).catch((e) => console.warn('[Cristal] ambiente', String(e?.stack ?? e)));
+import('./vista.js').then((m) => { const v = m.default({ S, el, boton, ir, abs, portada, apaisada, jugado, idioma, fibra, ajustes: () => A, duracion: historia, fondo: (u, a) => { amb?.guarda(u, a.display_name, a.appid); cambiar('fondo', 'guardado'); } }); addEventListener('cristal-vista', () => { const a = juegoAbierto() ?? recientes()[0]; if (a) v.abrir(a); }); })
+  .catch((e) => console.warn('[Cristal] vista rápida', String(e?.stack ?? e)));
+addEventListener('cristal-calma', () => cambiar('calma', !A.calma));
 import('./gratis.js').then((m) => { regalos = m.default({ S, el, boton, ir, idioma }); regalos.pintaNumero(); }).catch((e) => console.warn('[Cristal] gratis', String(e?.stack ?? e)));
 import('./cambios.js').then((m) => { vigia = m.default({ S, el, boton, ir, portada: apaisada, idioma, juegoAbierto }); vigia.pintaNumero(); }).catch((e) => console.warn('[Cristal] cambios', String(e?.stack ?? e)));
 import('./familia.js').then((m) => m.default({ S, el, boton, ir, portada: apaisada, jugado, idioma })).catch((e) => console.warn('[Cristal] familia', String(e?.stack ?? e)));
@@ -450,10 +468,13 @@ function ligero() {
 let pendiente = 0;
 function repasar() {
   pendiente = 0;
-  const partes = { ligero, vigilarLista, inicio, ficha, duracion, ahora, novedades, radar: () => extra?.radar(), arte: () => ponerArte(document.querySelector(FICHA)?.src) };
+  const partes = { ligero, ambiente: () => amb?.repasa(), vigilarLista, inicio, ficha, duracion, ahora, novedades, radar: () => extra?.radar(), arte: () => ponerArte(document.querySelector(FICHA)?.src) };
   for (const [n, f] of Object.entries(partes)) try { f(); } catch (e) { console.warn('[Cristal]', n, String(e?.stack ?? e)); }
 }
-new MutationObserver(() => { if (!pendiente) pendiente = setTimeout(repasar, 200); })
+// Con Steam tapado u oculto (por ejemplo, jugando) no se trabaja: se repasa una vez al volver.
+let debe = false;
+document.addEventListener('visibilitychange', () => { if (!document.hidden && debe) { debe = false; repasar(); } });
+new MutationObserver(() => { if (document.hidden) debe = true; else if (!pendiente) pendiente = setTimeout(repasar, 200); })
   .observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['src'] });
 repasar();
 // Enseña arriba la pestaña Console que Steam ya trae escondida.
@@ -462,4 +483,4 @@ addEventListener('cristal-panel', panel);
 addEventListener('cristal-sorpresa', sorpresa);
 setTimeout(compras, 15000);
 setInterval(compras, 5 * 60000);
-console.log('[Cristal] 0.19.5 listo', S === window ? 'sin ventana principal' : 'con datos de Steam');
+console.log('[Cristal] 0.20.0 listo', S === window ? 'sin ventana principal' : 'con datos de Steam');

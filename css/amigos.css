@@ -6,16 +6,93 @@ html body .currentUserContainer{border-bottom-color:var(--cr-linea)!important}
 html body .FriendsListContent .friendGroup{background:transparent!important;border-top-color:var(--cr-linea)!important}
 html body .friendGroup .groupName{text-transform:none!important;letter-spacing:0!important;font-weight:600;color:var(--cr-suave)!important}
 html body .socialListTab{text-transform:none!important;letter-spacing:0!important;color:var(--cr-suave)!important}
-html body .friendlistListContainer .friend{border-radius:10px;margin-inline:6px}
+html body .friendlistListContainer .friend{border-radius:var(--cr-r-2);margin-inline:6px}
 html body .friendlistListContainer .friend:hover{background:var(--cr-relleno)!important}
 html body :is(.friend,.currentUserContainer,.ChatSpeaker) :is(img.avatar,.avatarHolder>img:not(.avatarFrame img)){border-radius:50%}
-html body .quickAccessFriends .favoriteElement{border-radius:12px}
+html body .quickAccessFriends .favoriteElement{border-radius:var(--cr-r-2)}
 
 /* Conversación con burbujas */
 html body .chatWindow{background:var(--cr-tarjeta)!important}
-html body .chatHistory .msg.BSurIEbLTEY-:not(.timeDivision):not(.ChatMsgSlashEmote):not(:has(.chatImageContainer,iframe,video)){width:fit-content;max-width:min(78%,560px);box-sizing:border-box;padding:7px 13px!important;margin:2px 0;border-radius:17px;background:var(--cr-relleno)!important}
+html body .chatHistory .msg.BSurIEbLTEY-:not(.timeDivision):not(.ChatMsgSlashEmote):not(:has(.chatImageContainer,iframe,video)){width:fit-content;max-width:min(78%,560px);box-sizing:border-box;padding:7px 13px!important;margin:2px 0;border-radius:var(--cr-r-3);background:var(--cr-relleno)!important}
 html body .chatHistory .msg.isCurrentUser:not(.timeDivision):not(.ChatMsgSlashEmote):not(.EmojiOnly):not(:has(.chatImageContainer,iframe,video)){margin-inline-start:auto;background:var(--cr-azul)!important}
 html body .chatHistory .msg.isCurrentUser:not(:has(.chatImageContainer,iframe,video)) .msgText{color:#fff!important}
 html body .chatHistory .msg.isCurrentUser .msgText a{color:#fff!important;text-decoration:underline}
 html body .chatHistory .msg.EmojiOnly{background:transparent!important}
-html body .chatWindow .chatEntry textarea{border-radius:18px!important;padding-inline:14px;background:var(--cr-relleno)!important;color:var(--cr-texto)!important;box-shadow:none!important;border:none!important}
+html body .chatEntry{--b:36px;align-items:flex-end;gap:8px;padding:8px 10px!important;background:var(--cr-tarjeta)!important;box-shadow:none!important}
+html body .chatEntry.compactView{--b:28px}
+html body .chatEntry form{border-radius:22px;background:var(--cr-relleno)!important;box-shadow:none!important}
+html body .chatEntry form:focus-within{box-shadow:0 0 0 2px var(--cr-anillo)!important}
+html body .chatEntry form textarea{box-sizing:content-box;height:22px;min-height:22px;line-height:18px;padding-block:11px 9px;padding-inline:16px 4px;border:0!important;background:none!important;color:var(--cr-texto)!important;box-shadow:none!important;outline:none!important}
+html body .chatEntry .CVH0kQ-5qJ4-{gap:4px;margin:0;padding:0;background:none!important;box-shadow:none!important}
+html body .chatEntry .compactableHeight:not(.disconnectBlocker){align-items:center;gap:4px;min-height:42px;max-height:none}
+html body .chatEntry.compactView .compactableHeight:not(.disconnectBlocker){min-height:28px}
+html body .chatEntry .kzKCSSWaRZ4-{box-sizing:border-box;flex:none;display:inline-flex;align-items:center;justify-content:center;width:var(--b)!important;min-width:0!important;max-width:none!important;height:var(--b)!important;min-height:0!important;max-height:none!important;margin:0!important;border:0!important;border-radius:50%!important;background:none!important;box-shadow:none!important}
+html body .chatEntry .kzKCSSWaRZ4-:not(._4X5-n9MaD8g-):hover{background:var(--cr-relleno-2)!important}
+html body .chatEntry .kzKCSSWaRZ4-:focus-visible{outline:2px solid var(--cr-anillo)!important;outline-offset:1px}
+html body .chatEntry .kzKCSSWaRZ4- svg{width:22px;height:22px;margin:0!important}
+html body .chatEntry form>.kzKCSSWaRZ4-{align-self:flex-end;margin:3px 2px!important}
+html body .chatEntry.compactView form>.kzKCSSWaRZ4-{margin:0 2px!important}
+html body .chatEntry form>.kzKCSSWaRZ4-:not(._4X5-n9MaD8g-){background:var(--cr-azul)!important}
+html body .chatEntry form>.kzKCSSWaRZ4-:not(._4X5-n9MaD8g-):hover{background:var(--cr-azul-2)!important}
+
+/* Estados con los colores de la paleta: verde si juega, azul en línea, gris desconectado */
+html body .ingame :is(.DiM-YEuAiRQ-,.KzNkmPbkAaI-,.KzNkmPbkAaI- a){color:var(--cr-bien)!important}
+html body .online .KzNkmPbkAaI-,html body .offline :is(.DiM-YEuAiRQ-,.KzNkmPbkAaI-){color:var(--cr-suave)!important}
+
+/* Cabecera: los botones de la ventana no tapan la foto */
+html body .chatTitleBar .title-area-highlight{display:none}
+html body .friendListHeaderContainer.OSX:has(>.chatTitleBar) .currentUserContainer{padding-top:34px}
+html body .friendListHeaderContainer.OSX:has(>.chatTitleBar) .friendListButtons{top:64px}
+
+/* Ausentes: suaves, pero se leen */
+html body .friend.awayOrSnooze .labelHolder,html body .friend.awayOrSnooze .playerNameQuickAccessContainer{opacity:1!important}
+html body .friend.awayOrSnooze.online :is(.DiM-YEuAiRQ-,.playerName){color:color-mix(in srgb,var(--cr-enlace) 55%,var(--cr-suave))!important}
+html body .friend.awayOrSnooze .avatarHolder{opacity:.75}
+html body .friend.quickAccessFriend .playerName{text-overflow:ellipsis;-webkit-mask:none;mask:none}
+
+/* Títulos de «Amigos» y «Chats de grupo» */
+html body .friendsListSectionTitle{align-items:center;height:36px!important;border-top:1px solid var(--cr-linea)!important;background:var(--cr-fondo)!important;box-shadow:none!important;color:var(--cr-suave)!important}
+html body .compactView .friendsListSectionTitle{height:30px!important}
+html body .friendsListSectionTitle.chatSectionTitle:hover{background:linear-gradient(var(--cr-relleno) 0 0),var(--cr-fondo)!important}
+html body .friendsListSectionTitle .socialListTab{height:100%;margin:0}
+html body .friendsTabButtonsContainer{align-items:center}
+html body .friendsListSectionTitle .groupChatSectionTitle{padding-top:0!important;align-self:center;text-transform:none!important;letter-spacing:0!important;font-weight:600}
+html body .friendsListSectionTitle .createChatRoomButton{display:flex;align-items:center;margin:0}
+html body .friendsListSectionTitle .SVGIcon_NewChatGroup{margin-top:0;fill:var(--cr-suave)}
+html body .friendsListSectionTitle .SVGIcon_NewChatGroup line{stroke:var(--cr-fondo)}
+
+/* Pestañas del chat */
+html body .titleBarContainer.ChatTabs{align-items:center;padding-block:6px!important;border-bottom:1px solid var(--cr-linea);background:var(--cr-fondo)!important;box-shadow:none!important}
+html body .chatWindow .chatHeader{background:none!important;box-shadow:none!important}
+html body .msg.timeDivision:not(.new_messages){color:var(--cr-suave)!important;font-size:11px}
+html body .timeDivision:not(.new_messages,.time_passes) :is(.preHorizDivider,.horizDivider){background:var(--cr-linea)!important}
+html body .chatEntry.compactView form textarea{height:18px;min-height:18px;padding-block:5px}
+html body .chatEntry form>.kzKCSSWaRZ4-:not(._4X5-n9MaD8g-) .SVGIcon_Submit path{fill:#fff!important}
+
+/* Nombres largos: con puntos suspensivos */
+html body .friendlistListContainer .friend .labelHolder{flex:1;min-width:0;padding-inline-end:10px}
+html body .friendlistListContainer .friend .labelHolder>*{max-width:100%}
+html body .friendlistListContainer .friend :is(.playerName,.DiM-YEuAiRQ-,.KzNkmPbkAaI-){min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body .chatEntry:not(.compactView) form textarea{field-sizing:content}
+
+/* Restos vistos en Steam: franja de «Amigos», micrófono */
+html body .socialListTab.activeTab{height:36px;margin-top:0;border-block:1px solid var(--cr-linea)!important;background:var(--cr-fondo)!important;box-shadow:none!important}
+html body .compactView .socialListTab.activeTab{height:30px}
+html body .chatEntry .ChatMessageEntryVoice{margin:0;padding:0;border:0!important;outline:0!important;box-shadow:none!important}
+html body .chatEntry .ChatMessageEntryVoice:not(.Active){min-width:var(--b);max-width:var(--b);background:none!important}
+html body .chatEntry .ChatMessageEntryVoice.Active{border-radius:var(--cr-r-redonda)}
+html body .chatEntry .ChatMessageEntryVoice.Disabled{opacity:.4}
+html body .chatEntry .VoiceToggle.Inactive{width:var(--b)!important;min-width:0!important;height:var(--b)!important;border:0!important;border-radius:50%!important;background:none!important}
+html body .chatEntry .VoiceToggle.Inactive:not(.Disabled):hover{background:var(--cr-relleno-2)!important}
+html body .chatEntry .VoiceToggle:focus-visible{outline:2px solid var(--cr-anillo)!important;outline-offset:-2px}
+html body .chatEntry .ChatMessageEntryVoice:not(.Active) .VoiceToggleIconCtn{inset:0;margin:auto;width:24px;height:24px}
+
+/* Pestañas del chat: cada conversación */
+html body .chatTabList ._3FQwjlIgi7w-{gap:4px}
+html body .chatTabList .CKeTo7GUttw-{overflow:hidden;border-radius:var(--cr-r-2)!important}
+html body .chatTabList .CKeTo7GUttw-:before,html body .chatTabList .CKeTo7GUttw-:after{display:none}
+html body .chatTabList .CKeTo7GUttw-:not(.vkipGY2XbEk-):hover{background:var(--cr-relleno)!important}
+html body .chatTabList .CKeTo7GUttw-.vkipGY2XbEk-{background:var(--cr-relleno-2)!important}
+html body .chatTabList .CKeTo7GUttw-:focus-visible{outline:2px solid var(--cr-anillo)!important;outline-offset:-2px}
+html body .CKeTo7GUttw- .f4-Y24cYh0c- .SVGIcon_X_Line line{stroke:var(--cr-suave)}
+html body .CKeTo7GUttw- .f4-Y24cYh0c-:hover .SVGIcon_X_Line line{stroke:var(--cr-texto)}

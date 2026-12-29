@@ -1,0 +1,62 @@
+/* Cristal: la paleta y las medidas. Colores, esquinas y alturas salen de aquí; cambia uno y cambia en todo el tema.
+   Primer valor, modo claro; segundo, modo oscuro. Contraste mínimo de texto: 4,5. */
+html:root{
+  /* Superficies */
+  --cr-fondo:light-dark(#f2f2f6,#1b1b1d);
+  --cr-tarjeta:light-dark(#ffffff,#2a2a2d);
+  --cr-linea:light-dark(#00000017,#ffffff1f);
+  --cr-relleno:light-dark(#76768024,#8c8c9642);
+  --cr-relleno-2:light-dark(#76768038,#8c8c965c);
+  --cr-cristal:light-dark(#fafafcd1,#26262abd);
+  --cr-borde:light-dark(#ffffffe6,#ffffff29);
+  --cr-sombra:0 6px 18px light-dark(#0000001f,#00000059);
+  /* Texto */
+  --cr-texto:light-dark(#1d1d1f,#f5f5f7);
+  --cr-suave:light-dark(#5c5c62,#b4b4ba);
+  --cr-enlace:light-dark(#0060cc,#6cb4ff);
+  /* Color principal, siempre con texto blanco encima. js/ajustes.js lo cambia por el que elija la persona. */
+  --cr-azul:light-dark(#0066d6,#0a6fe0);
+  --cr-azul-2:light-dark(#0059bd,#0860c4);
+  --cr-azul-luz:#1a72dc;
+  /* Estados, para texto, iconos y bordes */
+  --cr-bien:light-dark(#1a7f37,#4cd070);
+  --cr-aviso:light-dark(#8a5a00,#ffc24b);
+  --cr-error:light-dark(#c62828,#ff8078);
+  /* Rellenos de estado, con texto blanco encima */
+  --cr-rebaja:#1f7a3d;
+  --cr-nuevo:#c92f2a;
+  /* Esquinas: mínima para casillas e iconos; 1 opciones de menú y etiquetas; 2 campos y miniaturas; 3 menús y tarjetas; 4 paneles.
+     Redonda, para botones, pestañas y buscadores. */
+  --cr-r-0:6px;
+  --cr-r-1:8px;
+  --cr-r-2:12px;
+  --cr-r-3:16px;
+  --cr-r-4:20px;
+  --cr-r-redonda:999px;
+  /* Alturas: pequeña, dentro de una barra, normal y destacada */
+  --cr-alto-s:28px;
+  --cr-alto-m:32px;
+  --cr-alto:36px;
+  --cr-alto-l:44px;
+  /* Anillo del teclado y botón apagado */
+  --cr-anillo:3px solid var(--cr-enlace);
+  --cr-apagado:.5;
+}
+/* Contraste, elegido en Personalizar. «Alto» se pone solo si el sistema pide más contraste. */
+html:root[data-cr-contraste=alto]{
+  --cr-suave:light-dark(#3a3a40,#dadade);
+  --cr-linea:light-dark(#00000073,#ffffff80);
+  --cr-borde:light-dark(#00000073,#ffffff80);
+  --cr-relleno:light-dark(#76768038,#8c8c9661);
+  --cr-relleno-2:light-dark(#76768057,#8c8c9680);
+  --cr-cristal:var(--cr-tarjeta);
+  --cr-enlace:light-dark(#004a9e,#a3d0ff);
+  --cr-bien:light-dark(#0f5c25,#7be495);
+  --cr-aviso:light-dark(#664200,#ffd685);
+  --cr-error:light-dark(#9c1414,#ffaea8);
+}
+html:root[data-cr-contraste=negro]{
+  --cr-fondo:light-dark(#f2f2f6,#000);
+  --cr-tarjeta:light-dark(#fff,#141416);
+  --cr-cristal:light-dark(#fafafcd1,#101012e6);
+}

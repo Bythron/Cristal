@@ -30,6 +30,8 @@ const ATAJOS = [
   [t('Juegos de tu familia', 'Family games'), 'familia familiar compartidos prestados family shared', aviso('cristal-familia')],
   [t('Máquina del tiempo del juego abierto', 'Time machine for the open game'), 'maquina del tiempo version antigua vieja old version time machine downgrade depot', aviso('cristal-maquina')],
   [t('Rayos X del juego abierto', 'X-ray the open game'), 'rayos x datos secretos partidas steamdb xray info', aviso('cristal-rayos')],
+  [t('Concentración: solo tus juegos', 'Focus: only your games'), 'concentracion calma esconder novedades focus calm hide news', aviso('cristal-calma')],
+  [t('Vista rápida del juego abierto', 'Quick look at the open game'), 'vista rapida espacio quick look space preview', aviso('cristal-vista')],
   [t('Sorpréndeme con un juego', 'Surprise me with a game'), 'sorprendeme sorpresa azar surprise random', aviso('cristal-sorpresa')],
   [t('Ventana más grande', 'Bigger window'), 'ventana tamano grande estirar window size bigger', () => tamano(1.15)],
   [t('Ventana más pequeña', 'Smaller window'), 'ventana tamano pequena encoger window size smaller', () => tamano(1 / 1.15)],
@@ -71,6 +73,11 @@ const TIPO = { coleccion: t('Colección', 'Collection'), atajo: t('Atajo', 'Shor
 // La Tienda y la Comunidad son una página encajada que tapa la ventana: se aparta mientras el buscador está abierto.
 const enBiblioteca = () => !!document.querySelector('.XE0-5ReyAJc->.Bxv-rzq11qA-:not([style*="none"])');
 const pagina = (ver) => { try { S.MainWindowBrowserManager?.m_browser?.SetVisible(ver); } catch (e) { console.warn('[Cristal] página', String(e)); } };
+// Si el buscador ha abierto otro panel de Cristal (Personalizar, Vista rápida…), la página vuelve cuando se cierre ese.
+function devolver() {
+  const otro = document.querySelector('dialog[open]');
+  if (otro) otro.addEventListener('close', () => setTimeout(devolver, 150), { once: true }); else if (!enBiblioteca()) pagina(true);
+}
 function abrir() {
   const previo = document.querySelector('.cr-k');
   if (previo) { previo.close(); previo.remove(); return; }
@@ -116,7 +123,7 @@ function abrir() {
     else if (e.key === 'Enter' && res[i]) { lanzar(res[i], e.metaKey || e.ctrlKey); e.preventDefault(); }
     else if (e.key === 'Escape') { cerrar(); e.preventDefault(); }
   });
-  d.addEventListener('close', () => { d.remove(); if (web) setTimeout(() => { if (!enBiblioteca() && !document.querySelector('.cr-k')) pagina(true); }, 150); });
+  d.addEventListener('close', () => { d.remove(); if (web) setTimeout(devolver, 150); });
   d.addEventListener('click', (e) => { if (e.target === d) cerrar(); });
   d.append(caja, lista, pie); document.body.append(d); d.showModal(); pintar(); window.SteamClient?.Window?.SetKeyFocus?.(true); caja.focus();
 }

@@ -140,5 +140,5 @@ function repasar() {
 const hoja = el('link'); hoja.id = 'cristal-ps5'; hoja.rel = 'stylesheet'; hoja.href = new URL('../css/ps5.css', import.meta.url).href;
 document.head.append(hoja);
 repasar();
-setInterval(repasar, 700);
+setInterval(() => { if (!document.hidden) repasar(); }, 700);
 console.log('[Cristal] inicio PS5 listo');

@@ -1,0 +1,46 @@
+/* Parámetros de Steam y Propiedades de un juego. */
+
+/* Título de la lista lateral */
+html body .OrbQbwXDhqM- .HDo1-kQMln0-{text-transform:none!important;letter-spacing:-.01em;line-height:1.25;color:var(--cr-texto)!important}
+
+/* Filas de opciones */
+html body .kwxrGJQL5-4-.-ELZx7BKnW4-{border-radius:var(--cr-r-2)}
+
+/* Selector de varias opciones: Automático, Pequeño… */
+html body .S-ML1xJ2g6g-:not(._7vVqomqu9DQ-){gap:2px;padding:3px;border-radius:var(--cr-r-3);background:var(--cr-relleno)!important}
+html body .S-ML1xJ2g6g-:not(._7vVqomqu9DQ-)>._6zj1EJeADnw-{box-sizing:border-box;min-width:0;min-height:30px;margin:0;padding:5px 10px;border:0;border-radius:13px;background:transparent!important;color:var(--cr-texto)!important;text-shadow:none;font-size:13px;font-weight:500}
+html body .S-ML1xJ2g6g-:not(._7vVqomqu9DQ-)>._6zj1EJeADnw-:before{display:none}
+html body .S-ML1xJ2g6g-:not(._7vVqomqu9DQ-)>._6zj1EJeADnw-:not(.TjMqoWzoLY4-):hover{background:var(--cr-relleno)!important}
+html body .S-ML1xJ2g6g-:not(._7vVqomqu9DQ-)>._6zj1EJeADnw-.mHUNUyJB78w-.mHUNUyJB78w-{background:var(--cr-azul)!important;color:#fff!important}
+html body .S-ML1xJ2g6g-:not(._7vVqomqu9DQ-)>._6zj1EJeADnw-.TjMqoWzoLY4-{opacity:var(--cr-apagado)}
+html body .S-ML1xJ2g6g->._6zj1EJeADnw-:focus-visible{outline:var(--cr-anillo)!important;outline-offset:2px}
+
+/* Cuenta: las tres tarjetas de arriba */
+html body .KTfXqPwdNAE- button._0MmUrot5OVQ-.DialogButton{display:flex;flex:1 1 0;flex-direction:column;align-items:center;justify-content:flex-start;width:auto;min-width:0;height:auto;min-height:112px;padding:6px 10px 12px;border-radius:var(--cr-r-3)!important;white-space:normal;overflow-wrap:break-word}
+html body button._0MmUrot5OVQ-._0MmUrot5OVQ-:not(.Disabled) :is(svg,.DRwZz6j7DGQ-){color:var(--cr-texto)!important}
+html body button._0MmUrot5OVQ-._0MmUrot5OVQ-:not(.Disabled) .Pl3wuAV1-WU-{line-height:16px;color:var(--cr-suave)!important}
+
+/* Almacenamiento */
+html body .cAV3zYpU38E- :is(.KzsVxJ44vX0- .OjuGFLJQEkg-,.PudT8BgYLqA-,.fLfB9QDH1O8-,._6p-RLdqaxCc-,.NQDXaVdE3gk-,.S7C2PunrURg-,.ZiUIJ4Z5Moc-){text-transform:none!important;letter-spacing:0!important;font-weight:500!important}
+html body .cAV3zYpU38E- .KzsVxJ44vX0- .OjuGFLJQEkg-{color:var(--cr-suave)!important;overflow-wrap:anywhere}
+html body .cAV3zYpU38E- .PudT8BgYLqA-{font-size:13px;line-height:16px}
+html body .cAV3zYpU38E- :is(.fLfB9QDH1O8-,._6p-RLdqaxCc-){font-size:12px}
+html body .cAV3zYpU38E- .WFo-pjspkWg-{row-gap:2px;margin-top:8px}
+html body .cAV3zYpU38E- .g4noNqBtBXA-{background:var(--cr-relleno-2)}
+html body .cAV3zYpU38E- .W2vYbIemD0c-._8cX9t4ga0cM-{background:light-dark(#8e8e93,#76767c)!important}
+html body .cAV3zYpU38E- .TTZ9NSR4SCU-{box-sizing:border-box;flex:none;width:30px;height:30px;border-radius:50%;background:var(--cr-relleno)!important;color:var(--cr-texto)!important}
+html body .cAV3zYpU38E- .TTZ9NSR4SCU-:is(:hover,:focus){background:var(--cr-relleno-2)!important}
+html body .cAV3zYpU38E- .GWoTl7XqUdw- .lKEFAr8Gjoc-{border-radius:var(--cr-r-2)}
+html body .cAV3zYpU38E- .GWoTl7XqUdw- .lKEFAr8Gjoc-:hover{background:var(--cr-relleno)!important}
+html body .cAV3zYpU38E- .GWoTl7XqUdw- .yCIpVq641aU-{border-radius:var(--cr-r-1)}
+html body .cAV3zYpU38E- .GWoTl7XqUdw- .ThQH2C25hxo-{height:1px;background:var(--cr-linea)!important}
+html body .cAV3zYpU38E- .pmgBBAjPnoA-.DialogButton{box-sizing:border-box;height:var(--cr-alto);min-height:0;padding-block:0;margin-inline-start:10px;border-radius:var(--cr-r-redonda)!important;background:var(--cr-relleno)!important;color:var(--cr-texto)!important;opacity:var(--cr-apagado)}
+html body .cAV3zYpU38E- .pmgBBAjPnoA-.DialogButton._6Nhp5MR9AA0-{opacity:1}
+html body .cAV3zYpU38E- .pmgBBAjPnoA-.DialogButton._6Nhp5MR9AA0-:hover{background:var(--cr-relleno-2)!important}
+
+/* Notificaciones: títulos de las dos columnas */
+html body .ax09xz49Grs-,html body .ax09xz49Grs- *{text-transform:none!important;letter-spacing:0!important;font-weight:500!important;color:var(--cr-suave)!important}
+html body .ax09xz49Grs-,html body .ax09xz49Grs- *{font-size:12px}
+
+/* Casillas sin marcar: que se vea el borde */
+html body :is(.KxUGCcjKvz4-,.cAV3zYpU38E-) .DialogCheckbox:not(.Active){flex-shrink:0;border-radius:var(--cr-r-0);background:var(--cr-relleno)!important;box-shadow:inset 0 0 0 1.5px var(--cr-suave)!important}

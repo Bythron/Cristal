@@ -1,8 +1,9 @@
 /* Inicio de sesión y cambio de cuenta. Solo aspecto: no lee ni toca lo que se escribe. Siempre oscuro. */
+html body .nDeyaiwwOlE-{color-scheme:only dark}
 html body .nDeyaiwwOlE-,html body .nDeyaiwwOlE- :is(div,span,a,button,input,label){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif!important}
 html body .nDeyaiwwOlE-{background:radial-gradient(120% 90% at 15% 0,#33405a,transparent 60%),radial-gradient(110% 80% at 100% 100%,#46314f,transparent 60%),#1b1b1d!important;border:0!important;box-shadow:none!important}
 html body .nDeyaiwwOlE- .h64NzMgcDZQ-{color:#f5f5f7!important;font-size:27px!important;font-weight:700!important;letter-spacing:-.02em;text-transform:none!important}
-html body .nDeyaiwwOlE- :is(input[type=text],input[type=password]){border-radius:12px!important;border:0!important;background:#ffffff1f!important;color:#fff!important}
-html body .nDeyaiwwOlE- button[type=submit]{border-radius:20px!important;background:linear-gradient(180deg,#2f8bf5,#0a6fe0)!important;color:#fff!important}
-html body .nDeyaiwwOlE- .uB2Ff-dOA4E- img{border-radius:18px}
-html body .nDeyaiwwOlE- .dUs0GOC7jSs-{border-radius:14px!important;background:#ffffff24!important}
+html body .nDeyaiwwOlE- :is(input[type=text],input[type=password]){border-radius:var(--cr-r-2)!important;border:0!important;background:#ffffff1f!important;color:#fff!important}
+html body .nDeyaiwwOlE- button[type=submit]{border-radius:var(--cr-r-4)!important;background:linear-gradient(180deg,var(--cr-azul-luz),var(--cr-azul))!important;color:#fff!important}
+html body .nDeyaiwwOlE- .uB2Ff-dOA4E- img{border-radius:var(--cr-r-4)}
+html body .nDeyaiwwOlE- .dUs0GOC7jSs-{border-radius:var(--cr-r-3)!important;background:#ffffff24!important}

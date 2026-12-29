@@ -1,15 +1,15 @@
 /* Añadir un juego que no es de Steam */
 html body .KxUGCcjKvz4- .Zr-jQ-3-jZs-{color:var(--cr-suave)!important}
-html body .KxUGCcjKvz4- .js9L--AlcBg-{margin-top:12px;padding:9px 0;border:0!important;border-radius:14px 14px 0 0;background:var(--cr-relleno)!important}
+html body .KxUGCcjKvz4- .js9L--AlcBg-{margin-top:12px;padding:9px 0;border:0!important;border-radius:var(--cr-r-3) var(--cr-r-3) 0 0;background:var(--cr-relleno)!important}
 html body .KxUGCcjKvz4- .js9L--AlcBg- :is(.tht4-l-WEH8-,.WoLprBvCjnE-){text-transform:none!important;font-weight:600!important;color:var(--cr-suave)!important}
 html body .KxUGCcjKvz4- .js9L--AlcBg- :is(.tht4-l-WEH8-,.WoLprBvCjnE-):hover{color:var(--cr-texto)!important}
-html body .KxUGCcjKvz4- .uOtlrDj-4uM-{padding:6px;border:0!important;border-radius:0 0 14px 14px;background:var(--cr-tarjeta)!important;box-shadow:inset 0 0 0 1px var(--cr-linea)!important}
-html body .KxUGCcjKvz4- .a7HNq2bJ93I-{flex:none;padding:5px 0;border-radius:10px}
+html body .KxUGCcjKvz4- .uOtlrDj-4uM-{padding:6px;border:0!important;border-radius:0 0 var(--cr-r-3) var(--cr-r-3);background:var(--cr-tarjeta)!important;box-shadow:inset 0 0 0 1px var(--cr-linea)!important}
+html body .KxUGCcjKvz4- .a7HNq2bJ93I-{flex:none;padding:5px 0;border-radius:var(--cr-r-2)}
 html body .KxUGCcjKvz4- .a7HNq2bJ93I-:hover{background:var(--cr-relleno)!important}
 html body .KxUGCcjKvz4- .a7HNq2bJ93I-:has(.DialogCheckbox.Active){background:color-mix(in srgb,var(--cr-azul) 22%,transparent)!important}
-html body .KxUGCcjKvz4- .a7HNq2bJ93I- .NuEpbz0AZ-0- img{border-radius:6px}
+html body .KxUGCcjKvz4- .a7HNq2bJ93I- .NuEpbz0AZ-0- img{border-radius:var(--cr-r-0)}
 html body .KxUGCcjKvz4- .a7HNq2bJ93I- .tht4-l-WEH8-{color:var(--cr-texto)!important;text-overflow:ellipsis}
 html body .KxUGCcjKvz4- .a7HNq2bJ93I- .WoLprBvCjnE-{opacity:1!important;font-style:normal!important;color:var(--cr-suave)!important;text-overflow:ellipsis}
-html body .KxUGCcjKvz4- .DialogCheckbox{border-radius:6px!important}
+html body .KxUGCcjKvz4- .DialogCheckbox{border-radius:var(--cr-r-0)!important}
 html body .KxUGCcjKvz4- .DialogCheckbox.Active{border-color:var(--cr-azul)!important;background:var(--cr-azul)!important}
-html body .KxUGCcjKvz4- .jjnI9ovhxJE-{border-radius:18px}
+html body .KxUGCcjKvz4- .jjnI9ovhxJE-{border-radius:var(--cr-r-4)}
